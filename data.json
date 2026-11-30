@@ -1,9 +1,9 @@
 {
-  "updateTime": "2026-11-30 07:41",
-  "memberPriceTime": "2026-11-30 07:41",
+  "updateTime": "2026-11-30 19:58",
+  "memberPriceTime": "2026-11-30 19:58",
   "source": "http://www.lzbftx.vip/quoteList.action",
-  "count": 2400,
-  "memberCount": 2282,
+  "count": 2397,
+  "memberCount": 2281,
   "products": [
     {
       "id": "apple-68628",
@@ -665,11 +665,11 @@
       "color": "冰川蓝色",
       "storage": "256GB",
       "channel": "*",
-      "price": 9120,
+      "price": 9140,
       "tags": [
         "原封"
       ],
-      "memberPrice": 9040
+      "memberPrice": 9060
     },
     {
       "id": "apple-67299",
@@ -809,11 +809,11 @@
       "color": "银色",
       "storage": "512GB",
       "channel": "*",
-      "price": 11180,
+      "price": 11200,
       "tags": [
         "原封"
       ],
-      "memberPrice": 11100
+      "memberPrice": 11120
     },
     {
       "id": "apple-63798",
@@ -881,11 +881,11 @@
       "color": "酒红色",
       "storage": "512GB",
       "channel": "*",
-      "price": 11000,
+      "price": 11020,
       "tags": [
         "原封"
       ],
-      "memberPrice": 10920
+      "memberPrice": 10940
     },
     {
       "id": "apple-67301",
@@ -953,11 +953,11 @@
       "color": "冰川蓝色",
       "storage": "512GB",
       "channel": "*",
-      "price": 11100,
+      "price": 11110,
       "tags": [
         "原封"
       ],
-      "memberPrice": 11020
+      "memberPrice": 11030
     },
     {
       "id": "apple-63800",
@@ -1403,11 +1403,11 @@
       "color": "银色",
       "storage": "256G",
       "channel": "*",
-      "price": 9010,
+      "price": 9040,
       "tags": [
         "原封"
       ],
-      "memberPrice": 8930
+      "memberPrice": 8960
     },
     {
       "id": "apple-68602",
@@ -1475,11 +1475,11 @@
       "color": "星宇橙色",
       "storage": "256G",
       "channel": "*",
-      "price": 8600,
+      "price": 8620,
       "tags": [
         "原封"
       ],
-      "memberPrice": 8520
+      "memberPrice": 8540
     },
     {
       "id": "apple-68601",
@@ -1673,11 +1673,11 @@
       "color": "银色",
       "storage": "256GB",
       "channel": "*",
-      "price": 10260,
+      "price": 10250,
       "tags": [
         "原封"
       ],
-      "memberPrice": 10180
+      "memberPrice": 10170
     },
     {
       "id": "apple-67315",
@@ -1745,11 +1745,11 @@
       "color": "酒红色",
       "storage": "256GB",
       "channel": "*",
-      "price": 10380,
+      "price": 10370,
       "tags": [
         "原封"
       ],
-      "memberPrice": 10300
+      "memberPrice": 10290
     },
     {
       "id": "apple-63827",
@@ -1889,11 +1889,11 @@
       "color": "黑色",
       "storage": "512GB",
       "channel": "*",
-      "price": 11970,
+      "price": 11980,
       "tags": [
         "原封"
       ],
-      "memberPrice": 11890
+      "memberPrice": 11900
     },
     {
       "id": "apple-67336",
@@ -2105,11 +2105,11 @@
       "color": "冰川蓝色",
       "storage": "512GB",
       "channel": "*",
-      "price": 11920,
+      "price": 11930,
       "tags": [
         "原封"
       ],
-      "memberPrice": 11840
+      "memberPrice": 11850
     },
     {
       "id": "apple-66214",
@@ -2382,42 +2382,6 @@
       "memberPrice": 1190
     },
     {
-      "id": "huawei-67531",
-      "sourceId": "67531",
-      "shopId": "59219",
-      "brand": "huawei",
-      "category": "华为ND",
-      "name": "华为nova16pro-512G天际白昆仑玻璃版(原封)",
-      "model": "",
-      "sku": "",
-      "color": "天际白",
-      "storage": "512G",
-      "channel": "*",
-      "price": 3470,
-      "tags": [
-        "原封"
-      ],
-      "memberPrice": 3420
-    },
-    {
-      "id": "huawei-62219",
-      "sourceId": "62219",
-      "shopId": "59219",
-      "brand": "huawei",
-      "category": "华为ND",
-      "name": "Hi畅享80-8+256G5G流光金(原封)",
-      "model": "",
-      "sku": "",
-      "color": "流光金",
-      "storage": "",
-      "channel": "*",
-      "price": 1230,
-      "tags": [
-        "原封"
-      ],
-      "memberPrice": 1190
-    },
-    {
       "id": "huawei-67534",
       "sourceId": "67534",
       "shopId": "59219",
@@ -2429,11 +2393,11 @@
       "color": "星空黑",
       "storage": "512G",
       "channel": "*",
-      "price": 3470,
+      "price": 3430,
       "tags": [
         "原封"
       ],
-      "memberPrice": 3420
+      "memberPrice": 3380
     },
     {
       "id": "huawei-65061",
@@ -2465,11 +2429,11 @@
       "color": "晴空蓝",
       "storage": "512G",
       "channel": "*",
-      "price": 3820,
+      "price": 3800,
       "tags": [
         "原封"
       ],
-      "memberPrice": 3770
+      "memberPrice": 3750
     },
     {
       "id": "huawei-63755",
@@ -2501,11 +2465,11 @@
       "color": "天际白",
       "storage": "512G",
       "channel": "*",
-      "price": 3750,
+      "price": 3730,
       "tags": [
         "原封"
       ],
-      "memberPrice": 3700
+      "memberPrice": 3680
     },
     {
       "id": "huawei-65062",
@@ -2537,11 +2501,11 @@
       "color": "星空黑",
       "storage": "512G",
       "channel": "*",
-      "price": 3730,
+      "price": 3710,
       "tags": [
         "原封"
       ],
-      "memberPrice": 3680
+      "memberPrice": 3660
     },
     {
       "id": "huawei-64535",
@@ -2573,11 +2537,11 @@
       "color": "向新绿",
       "storage": "",
       "channel": "*",
-      "price": 3450,
+      "price": 3430,
       "tags": [
         "原封"
       ],
-      "memberPrice": 3400
+      "memberPrice": 3380
     },
     {
       "id": "huawei-64536",
@@ -2681,11 +2645,11 @@
       "color": "曜金黑",
       "storage": "256G",
       "channel": "*",
-      "price": 1490,
+      "price": 1480,
       "tags": [
         "原封"
       ],
-      "memberPrice": 1450
+      "memberPrice": 1440
     },
     {
       "id": "huawei-63252",
@@ -2717,11 +2681,11 @@
       "color": "流沙金",
       "storage": "512G",
       "channel": "*",
-      "price": 1770,
+      "price": 1760,
       "tags": [
         "原封"
       ],
-      "memberPrice": 1730
+      "memberPrice": 1720
     },
     {
       "id": "huawei-63250",
@@ -2753,11 +2717,11 @@
       "color": "星海蓝",
       "storage": "512G",
       "channel": "*",
-      "price": 1770,
+      "price": 1760,
       "tags": [
         "原封"
       ],
-      "memberPrice": 1730
+      "memberPrice": 1720
     },
     {
       "id": "huawei-65674",
@@ -2789,11 +2753,11 @@
       "color": "曜金黑",
       "storage": "512G",
       "channel": "*",
-      "price": 1800,
+      "price": 1780,
       "tags": [
         "原封"
       ],
-      "memberPrice": 1760
+      "memberPrice": 1740
     },
     {
       "id": "huawei-65676",
@@ -2825,11 +2789,11 @@
       "color": "冰晶蓝",
       "storage": "256G",
       "channel": "*",
-      "price": 1390,
+      "price": 1380,
       "tags": [
         "原封"
       ],
-      "memberPrice": 1350
+      "memberPrice": 1340
     },
     {
       "id": "huawei-65675",
@@ -2861,11 +2825,11 @@
       "color": "曜金黑",
       "storage": "256G",
       "channel": "*",
-      "price": 1440,
+      "price": 1430,
       "tags": [
         "原封"
       ],
-      "memberPrice": 1400
+      "memberPrice": 1390
     },
     {
       "id": "huawei-64816",
@@ -2897,11 +2861,11 @@
       "color": "曜金黑",
       "storage": "128G",
       "channel": "*",
-      "price": 1190,
+      "price": 1180,
       "tags": [
         "原封"
       ],
-      "memberPrice": 1150
+      "memberPrice": 1140
     },
     {
       "id": "huawei-64577",
@@ -2933,11 +2897,11 @@
       "color": "天际白",
       "storage": "256G",
       "channel": "*",
-      "price": 1330,
+      "price": 1320,
       "tags": [
         "原封"
       ],
-      "memberPrice": 1290
+      "memberPrice": 1280
     },
     {
       "id": "huawei-64547",
@@ -2969,11 +2933,11 @@
       "color": "",
       "storage": "256G",
       "channel": "*",
-      "price": 1320,
+      "price": 1300,
       "tags": [
         "原封"
       ],
-      "memberPrice": 1280
+      "memberPrice": 1260
     },
     {
       "id": "huawei-64817",
@@ -3005,11 +2969,11 @@
       "color": "曜金黑",
       "storage": "256G",
       "channel": "*",
-      "price": 1350,
+      "price": 1340,
       "tags": [
         "原封"
       ],
-      "memberPrice": 1310
+      "memberPrice": 1300
     },
     {
       "id": "huawei-64578",
@@ -3221,11 +3185,11 @@
       "color": "羽沙白",
       "storage": "256G",
       "channel": "*",
-      "price": 1430,
+      "price": 1440,
       "tags": [
         "原封"
       ],
-      "memberPrice": 1390
+      "memberPrice": 1400
     },
     {
       "id": "huawei-65407",
@@ -3329,11 +3293,11 @@
       "color": "羽沙白",
       "storage": "128G",
       "channel": "*",
-      "price": 1260,
+      "price": 1250,
       "tags": [
         "原封"
       ],
-      "memberPrice": 1220
+      "memberPrice": 1210
     },
     {
       "id": "huawei-65412",
@@ -3689,11 +3653,11 @@
       "color": "雪域白",
       "storage": "512G",
       "channel": "*",
-      "price": 2170,
+      "price": 2160,
       "tags": [
         "原封"
       ],
-      "memberPrice": 2130
+      "memberPrice": 2120
     },
     {
       "id": "huawei-65430",
@@ -3725,11 +3689,11 @@
       "color": "曜金黑",
       "storage": "512G",
       "channel": "*",
-      "price": 2280,
+      "price": 2260,
       "tags": [
         "原封"
       ],
-      "memberPrice": 2240
+      "memberPrice": 2220
     },
     {
       "id": "huawei-68128",
@@ -4013,11 +3977,11 @@
       "color": "",
       "storage": "256G",
       "channel": "*",
-      "price": 1770,
+      "price": 1790,
       "tags": [
         "原封"
       ],
-      "memberPrice": 1730
+      "memberPrice": 1750
     },
     {
       "id": "huawei-67520",
@@ -4031,11 +3995,11 @@
       "color": "幻彩贝母",
       "storage": "256G",
       "channel": "*",
-      "price": 2440,
+      "price": 2430,
       "tags": [
         "原封"
       ],
-      "memberPrice": 2390
+      "memberPrice": 2380
     },
     {
       "id": "huawei-69547",
@@ -4067,11 +4031,11 @@
       "color": "晴空蓝",
       "storage": "256G",
       "channel": "*",
-      "price": 2440,
+      "price": 2430,
       "tags": [
         "原封"
       ],
-      "memberPrice": 2390
+      "memberPrice": 2380
     },
     {
       "id": "huawei-69546",
@@ -4103,11 +4067,11 @@
       "color": "天际白",
       "storage": "256G",
       "channel": "*",
-      "price": 2440,
+      "price": 2430,
       "tags": [
         "原封"
       ],
-      "memberPrice": 2390
+      "memberPrice": 2380
     },
     {
       "id": "huawei-69549",
@@ -4121,11 +4085,11 @@
       "color": "幻夜黑",
       "storage": "512G",
       "channel": "*",
-      "price": 2260,
+      "price": 2250,
       "tags": [
         "原封"
       ],
-      "memberPrice": 2220
+      "memberPrice": 2210
     },
     {
       "id": "huawei-67522",
@@ -4139,11 +4103,11 @@
       "color": "星空黑",
       "storage": "256G",
       "channel": "*",
-      "price": 2440,
+      "price": 2430,
       "tags": [
         "原封"
       ],
-      "memberPrice": 2390
+      "memberPrice": 2380
     },
     {
       "id": "huawei-69552",
@@ -4157,11 +4121,11 @@
       "color": "",
       "storage": "512G",
       "channel": "*",
-      "price": 2270,
+      "price": 2260,
       "tags": [
         "原封"
       ],
-      "memberPrice": 2230
+      "memberPrice": 2220
     },
     {
       "id": "huawei-67524",
@@ -4175,11 +4139,11 @@
       "color": "幻彩贝母",
       "storage": "512G",
       "channel": "*",
-      "price": 2840,
+      "price": 2830,
       "tags": [
         "原封"
       ],
-      "memberPrice": 2790
+      "memberPrice": 2780
     },
     {
       "id": "huawei-69554",
@@ -4193,11 +4157,11 @@
       "color": "流沙金",
       "storage": "256G",
       "channel": "*",
-      "price": 1940,
+      "price": 2000,
       "tags": [
         "原封"
       ],
-      "memberPrice": 1900
+      "memberPrice": 1960
     },
     {
       "id": "huawei-67525",
@@ -4211,11 +4175,11 @@
       "color": "晴空蓝",
       "storage": "512G",
       "channel": "*",
-      "price": 2840,
+      "price": 2830,
       "tags": [
         "原封"
       ],
-      "memberPrice": 2790
+      "memberPrice": 2780
     },
     {
       "id": "huawei-69556",
@@ -4229,11 +4193,11 @@
       "color": "",
       "storage": "256G",
       "channel": "*",
-      "price": 1940,
+      "price": 2000,
       "tags": [
         "原封"
       ],
-      "memberPrice": 1900
+      "memberPrice": 1960
     },
     {
       "id": "huawei-67523",
@@ -4247,11 +4211,11 @@
       "color": "天际白",
       "storage": "512G",
       "channel": "*",
-      "price": 2840,
+      "price": 2830,
       "tags": [
         "原封"
       ],
-      "memberPrice": 2790
+      "memberPrice": 2780
     },
     {
       "id": "huawei-69553",
@@ -4265,11 +4229,11 @@
       "color": "雪域白",
       "storage": "256G",
       "channel": "*",
-      "price": 1940,
+      "price": 2000,
       "tags": [
         "原封"
       ],
-      "memberPrice": 1900
+      "memberPrice": 1960
     },
     {
       "id": "huawei-67526",
@@ -4283,11 +4247,11 @@
       "color": "星空黑",
       "storage": "512G",
       "channel": "*",
-      "price": 2840,
+      "price": 2830,
       "tags": [
         "原封"
       ],
-      "memberPrice": 2790
+      "memberPrice": 2780
     },
     {
       "id": "huawei-69555",
@@ -4301,11 +4265,11 @@
       "color": "曜金黑",
       "storage": "256G",
       "channel": "*",
-      "price": 1940,
+      "price": 2000,
       "tags": [
         "原封"
       ],
-      "memberPrice": 1900
+      "memberPrice": 1960
     },
     {
       "id": "huawei-67528",
@@ -4319,11 +4283,11 @@
       "color": "幻彩贝母",
       "storage": "256G",
       "channel": "*",
-      "price": 3080,
+      "price": 3050,
       "tags": [
         "原封"
       ],
-      "memberPrice": 3030
+      "memberPrice": 3000
     },
     {
       "id": "huawei-69558",
@@ -4337,11 +4301,11 @@
       "color": "流沙金",
       "storage": "512G",
       "channel": "*",
-      "price": 2370,
+      "price": 2390,
       "tags": [
         "原封"
       ],
-      "memberPrice": 2330
+      "memberPrice": 2350
     },
     {
       "id": "huawei-67529",
@@ -4355,11 +4319,11 @@
       "color": "晴空蓝",
       "storage": "256G",
       "channel": "*",
-      "price": 3080,
+      "price": 3050,
       "tags": [
         "原封"
       ],
-      "memberPrice": 3030
+      "memberPrice": 3000
     },
     {
       "id": "huawei-69560",
@@ -4373,11 +4337,11 @@
       "color": "",
       "storage": "512G",
       "channel": "*",
-      "price": 2370,
+      "price": 2390,
       "tags": [
         "原封"
       ],
-      "memberPrice": 2330
+      "memberPrice": 2350
     },
     {
       "id": "huawei-67527",
@@ -4391,11 +4355,11 @@
       "color": "天际白",
       "storage": "256G",
       "channel": "*",
-      "price": 3080,
+      "price": 3050,
       "tags": [
         "原封"
       ],
-      "memberPrice": 3030
+      "memberPrice": 3000
     },
     {
       "id": "huawei-69557",
@@ -4427,11 +4391,11 @@
       "color": "星空黑",
       "storage": "256G",
       "channel": "*",
-      "price": 3080,
+      "price": 3050,
       "tags": [
         "原封"
       ],
-      "memberPrice": 3030
+      "memberPrice": 3000
     },
     {
       "id": "huawei-69559",
@@ -4463,11 +4427,11 @@
       "color": "幻彩贝母",
       "storage": "512G",
       "channel": "*",
-      "price": 3470,
+      "price": 3430,
       "tags": [
         "原封"
       ],
-      "memberPrice": 3420
+      "memberPrice": 3380
     },
     {
       "id": "huawei-63050",
@@ -4499,11 +4463,11 @@
       "color": "晴空蓝",
       "storage": "512G",
       "channel": "*",
-      "price": 3470,
+      "price": 3430,
       "tags": [
         "原封"
       ],
-      "memberPrice": 3420
+      "memberPrice": 3380
     },
     {
       "id": "huawei-63051",
@@ -4524,6 +4488,24 @@
       "memberPrice": 1300
     },
     {
+      "id": "huawei-67531",
+      "sourceId": "67531",
+      "shopId": "59219",
+      "brand": "huawei",
+      "category": "华为ND",
+      "name": "华为nova16pro-512G天际白昆仑玻璃版(原封)",
+      "model": "",
+      "sku": "",
+      "color": "天际白",
+      "storage": "512G",
+      "channel": "*",
+      "price": 3430,
+      "tags": [
+        "原封"
+      ],
+      "memberPrice": 3380
+    },
+    {
       "id": "huawei-59117",
       "sourceId": "59117",
       "shopId": "59219",
@@ -4542,22 +4524,22 @@
       "memberPrice": 3500
     },
     {
-      "id": "huawei-69175",
-      "sourceId": "69175",
+      "id": "huawei-64900",
+      "sourceId": "64900",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为",
-      "name": "Mate90pro 12+256 琥珀橙原封",
+      "name": "Mate80Pro 16GB+1TB 曜石黑原封",
       "model": "",
       "sku": "",
-      "color": "琥珀橙",
-      "storage": "",
+      "color": "曜石黑",
+      "storage": "1TB",
       "channel": "*",
-      "price": 6000,
+      "price": 6720,
       "tags": [
         "原封"
       ],
-      "memberPrice": 5930
+      "memberPrice": 6650
     },
     {
       "id": "huawei-59120",
@@ -4578,15 +4560,15 @@
       "memberPrice": 3780
     },
     {
-      "id": "huawei-69173",
-      "sourceId": "69173",
+      "id": "huawei-69175",
+      "sourceId": "69175",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为",
-      "name": "Mate90pro 12+256 曜石黑原封",
+      "name": "Mate90pro 12+256 琥珀橙原封",
       "model": "",
       "sku": "",
-      "color": "曜石黑",
+      "color": "琥珀橙",
       "storage": "",
       "channel": "*",
       "price": 6000,
@@ -4614,15 +4596,15 @@
       "memberPrice": 3420
     },
     {
-      "id": "huawei-69176",
-      "sourceId": "69176",
+      "id": "huawei-69173",
+      "sourceId": "69173",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为",
-      "name": "Mate90pro 12+256 翡冷翠原封",
+      "name": "Mate90pro 12+256 曜石黑原封",
       "model": "",
       "sku": "",
-      "color": "翡冷翠",
+      "color": "曜石黑",
       "storage": "",
       "channel": "*",
       "price": 6000,
@@ -4650,22 +4632,22 @@
       "memberPrice": 3420
     },
     {
-      "id": "huawei-69179",
-      "sourceId": "69179",
+      "id": "huawei-69176",
+      "sourceId": "69176",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为",
-      "name": "Mate90pro 12+512 晶钻白原封",
+      "name": "Mate90pro 12+256 翡冷翠原封",
       "model": "",
       "sku": "",
-      "color": "晶钻白",
+      "color": "翡冷翠",
       "storage": "",
       "channel": "*",
-      "price": 6970,
+      "price": 6000,
       "tags": [
         "原封"
       ],
-      "memberPrice": 6900
+      "memberPrice": 5930
     },
     {
       "id": "huawei-64806",
@@ -4686,15 +4668,15 @@
       "memberPrice": 3070
     },
     {
-      "id": "huawei-69177",
-      "sourceId": "69177",
+      "id": "huawei-69179",
+      "sourceId": "69179",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为",
-      "name": "Mate90pro 12+512 曜石黑原封",
+      "name": "Mate90pro 12+512 晶钻白原封",
       "model": "",
       "sku": "",
-      "color": "曜石黑",
+      "color": "晶钻白",
       "storage": "",
       "channel": "*",
       "price": 6970,
@@ -4722,6 +4704,42 @@
       "memberPrice": 3070
     },
     {
+      "id": "huawei-69177",
+      "sourceId": "69177",
+      "shopId": "59219",
+      "brand": "huawei",
+      "category": "华为",
+      "name": "Mate90pro 12+512 曜石黑原封",
+      "model": "",
+      "sku": "",
+      "color": "曜石黑",
+      "storage": "",
+      "channel": "*",
+      "price": 6970,
+      "tags": [
+        "原封"
+      ],
+      "memberPrice": 6900
+    },
+    {
+      "id": "huawei-64807",
+      "sourceId": "64807",
+      "shopId": "59219",
+      "brand": "huawei",
+      "category": "华为",
+      "name": "Mate70Air 12+512GB金丝银锦原封",
+      "model": "",
+      "sku": "",
+      "color": "金丝银锦",
+      "storage": "512GB",
+      "channel": "*",
+      "price": 3450,
+      "tags": [
+        "原封"
+      ],
+      "memberPrice": 3380
+    },
+    {
       "id": "huawei-69180",
       "sourceId": "69180",
       "shopId": "59219",
@@ -4740,15 +4758,15 @@
       "memberPrice": 6830
     },
     {
-      "id": "huawei-64807",
-      "sourceId": "64807",
+      "id": "huawei-64808",
+      "sourceId": "64808",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为",
-      "name": "Mate70Air 12+512GB金丝银锦原封",
+      "name": "Mate70Air 12+512GB羽衣白原封",
       "model": "",
       "sku": "",
-      "color": "金丝银锦",
+      "color": "羽衣白",
       "storage": "512GB",
       "channel": "*",
       "price": 3450,
@@ -4776,15 +4794,15 @@
       "memberPrice": 6320
     },
     {
-      "id": "huawei-64808",
-      "sourceId": "64808",
+      "id": "huawei-64809",
+      "sourceId": "64809",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为",
-      "name": "Mate70Air 12+512GB羽衣白原封",
+      "name": "Mate70Air 12+512GB曜金黑原封",
       "model": "",
       "sku": "",
-      "color": "羽衣白",
+      "color": "曜金黑",
       "storage": "512GB",
       "channel": "*",
       "price": 3450,
@@ -4812,22 +4830,22 @@
       "memberPrice": 6250
     },
     {
-      "id": "huawei-64809",
-      "sourceId": "64809",
+      "id": "huawei-61313",
+      "sourceId": "61313",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为",
-      "name": "Mate70Air 12+512GB曜金黑原封",
+      "name": "Pura X 12GB+512GB 原封零度白",
       "model": "",
       "sku": "",
-      "color": "曜金黑",
+      "color": "零度白",
       "storage": "512GB",
       "channel": "*",
-      "price": 3450,
+      "price": 6020,
       "tags": [
         "原封"
       ],
-      "memberPrice": 3380
+      "memberPrice": 5950
     },
     {
       "id": "huawei-64924",
@@ -4848,22 +4866,22 @@
       "memberPrice": 6350
     },
     {
-      "id": "huawei-61313",
-      "sourceId": "61313",
+      "id": "huawei-69376",
+      "sourceId": "69376",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为",
-      "name": "Pura X 12GB+512GB 原封零度白",
+      "name": "Pura X 12GB+512GB 原封型格红",
       "model": "",
       "sku": "",
-      "color": "零度白",
+      "color": "型格红",
       "storage": "512GB",
       "channel": "*",
-      "price": 6020,
+      "price": 5990,
       "tags": [
         "原封"
       ],
-      "memberPrice": 5950
+      "memberPrice": 5920
     },
     {
       "id": "huawei-64926",
@@ -4884,22 +4902,22 @@
       "memberPrice": 6230
     },
     {
-      "id": "huawei-69376",
-      "sourceId": "69376",
+      "id": "huawei-68225",
+      "sourceId": "68225",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为",
-      "name": "Pura X 12GB+512GB 原封型格红",
+      "name": "Pura X 12GB+512GB 原封型格紫",
       "model": "",
       "sku": "",
-      "color": "型格红",
+      "color": "",
       "storage": "512GB",
       "channel": "*",
-      "price": 5950,
+      "price": 5970,
       "tags": [
         "原封"
       ],
-      "memberPrice": 5880
+      "memberPrice": 5900
     },
     {
       "id": "huawei-66965",
@@ -4920,22 +4938,22 @@
       "memberPrice": 3720
     },
     {
-      "id": "huawei-68225",
-      "sourceId": "68225",
+      "id": "huawei-61315",
+      "sourceId": "61315",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为",
-      "name": "Pura X 12GB+512GB 原封型格紫",
+      "name": "Pura X 12GB+512GB 原封月影灰",
       "model": "",
       "sku": "",
-      "color": "",
+      "color": "月影灰",
       "storage": "512GB",
       "channel": "*",
-      "price": 5950,
+      "price": 5870,
       "tags": [
         "原封"
       ],
-      "memberPrice": 5880
+      "memberPrice": 5800
     },
     {
       "id": "huawei-66963",
@@ -4956,22 +4974,22 @@
       "memberPrice": 3680
     },
     {
-      "id": "huawei-61315",
-      "sourceId": "61315",
+      "id": "huawei-67052",
+      "sourceId": "67052",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为",
-      "name": "Pura X 12GB+512GB 原封月影灰",
+      "name": "Pura X 16GB+512GB 原封型格橙",
       "model": "",
       "sku": "",
-      "color": "月影灰",
+      "color": "",
       "storage": "512GB",
       "channel": "*",
-      "price": 5870,
+      "price": 6240,
       "tags": [
         "原封"
       ],
-      "memberPrice": 5800
+      "memberPrice": 6170
     },
     {
       "id": "huawei-66964",
@@ -4992,22 +5010,22 @@
       "memberPrice": 3680
     },
     {
-      "id": "huawei-67052",
-      "sourceId": "67052",
+      "id": "huawei-67051",
+      "sourceId": "67051",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为",
-      "name": "Pura X 16GB+512GB 原封型格橙",
+      "name": "Pura X 16GB+512GB 原封型格紫",
       "model": "",
       "sku": "",
       "color": "",
       "storage": "512GB",
       "channel": "*",
-      "price": 6250,
+      "price": 6370,
       "tags": [
         "原封"
       ],
-      "memberPrice": 6180
+      "memberPrice": 6300
     },
     {
       "id": "huawei-69198",
@@ -5028,22 +5046,22 @@
       "memberPrice": 7480
     },
     {
-      "id": "huawei-67051",
-      "sourceId": "67051",
+      "id": "huawei-67573",
+      "sourceId": "67573",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为",
-      "name": "Pura X 16GB+512GB 原封型格紫",
+      "name": "Pura X 16GB+512GB 原封型格红",
       "model": "",
       "sku": "",
-      "color": "",
+      "color": "型格红",
       "storage": "512GB",
       "channel": "*",
-      "price": 6390,
+      "price": 6320,
       "tags": [
         "原封"
       ],
-      "memberPrice": 6320
+      "memberPrice": 6250
     },
     {
       "id": "huawei-69200",
@@ -5064,22 +5082,22 @@
       "memberPrice": 7430
     },
     {
-      "id": "huawei-67573",
-      "sourceId": "67573",
+      "id": "huawei-62783",
+      "sourceId": "62783",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为",
-      "name": "Pura X 16GB+512GB 原封型格红",
+      "name": "Pura80Pro 12+1TB5G原封釉黑",
       "model": "",
       "sku": "",
-      "color": "型格红",
-      "storage": "512GB",
+      "color": "釉黑",
+      "storage": "",
       "channel": "*",
-      "price": 6320,
+      "price": 4520,
       "tags": [
         "原封"
       ],
-      "memberPrice": 6250
+      "memberPrice": 4450
     },
     {
       "id": "huawei-69197",
@@ -5100,22 +5118,22 @@
       "memberPrice": 7480
     },
     {
-      "id": "huawei-62783",
-      "sourceId": "62783",
+      "id": "huawei-62786",
+      "sourceId": "62786",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为",
-      "name": "Pura80Pro 12+1TB5G原封釉黑",
+      "name": "Pura80Pro+ 16+512GB5G原封釉青",
       "model": "",
       "sku": "",
-      "color": "釉黑",
+      "color": "釉青",
       "storage": "",
       "channel": "*",
-      "price": 4520,
+      "price": 4390,
       "tags": [
         "原封"
       ],
-      "memberPrice": 4450
+      "memberPrice": 4320
     },
     {
       "id": "huawei-69199",
@@ -5136,22 +5154,22 @@
       "memberPrice": 7430
     },
     {
-      "id": "huawei-62786",
-      "sourceId": "62786",
+      "id": "huawei-66868",
+      "sourceId": "66868",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为",
-      "name": "Pura80Pro+ 16+512GB5G原封釉青",
+      "name": "Pura X Max12+256GB 原封幻夜黑",
       "model": "",
       "sku": "",
-      "color": "釉青",
-      "storage": "",
+      "color": "幻夜黑",
+      "storage": "256GB",
       "channel": "*",
-      "price": 4390,
+      "price": 9970,
       "tags": [
         "原封"
       ],
-      "memberPrice": 4320
+      "memberPrice": 9900
     },
     {
       "id": "huawei-64920",
@@ -5172,22 +5190,22 @@
       "memberPrice": 7180
     },
     {
-      "id": "huawei-66868",
-      "sourceId": "66868",
+      "id": "huawei-66871",
+      "sourceId": "66871",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为",
-      "name": "Pura X Max12+256GB 原封幻夜黑",
+      "name": "Pura X Max12+256GB 原封橄榄金",
       "model": "",
       "sku": "",
-      "color": "幻夜黑",
+      "color": "橄榄金",
       "storage": "256GB",
       "channel": "*",
-      "price": 9970,
+      "price": 9850,
       "tags": [
         "原封"
       ],
-      "memberPrice": 9900
+      "memberPrice": 9780
     },
     {
       "id": "huawei-64922",
@@ -5208,22 +5226,22 @@
       "memberPrice": 7150
     },
     {
-      "id": "huawei-66871",
-      "sourceId": "66871",
+      "id": "huawei-66873",
+      "sourceId": "66873",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为",
-      "name": "Pura X Max12+256GB 原封橄榄金",
+      "name": "Pura X Max12+512GB 原封幻夜黑",
       "model": "",
       "sku": "",
-      "color": "橄榄金",
-      "storage": "256GB",
+      "color": "幻夜黑",
+      "storage": "512GB",
       "channel": "*",
-      "price": 9850,
+      "price": 10590,
       "tags": [
         "原封"
       ],
-      "memberPrice": 9780
+      "memberPrice": 10520
     },
     {
       "id": "huawei-64919",
@@ -5244,42 +5262,6 @@
       "memberPrice": 7250
     },
     {
-      "id": "huawei-66873",
-      "sourceId": "66873",
-      "shopId": "59219",
-      "brand": "huawei",
-      "category": "华为",
-      "name": "Pura X Max12+512GB 原封幻夜黑",
-      "model": "",
-      "sku": "",
-      "color": "幻夜黑",
-      "storage": "512GB",
-      "channel": "*",
-      "price": 10600,
-      "tags": [
-        "原封"
-      ],
-      "memberPrice": 10530
-    },
-    {
-      "id": "huawei-66966",
-      "sourceId": "66966",
-      "shopId": "59219",
-      "brand": "huawei",
-      "category": "华为",
-      "name": "Pura90 12+512GB原封罗兰紫",
-      "model": "",
-      "sku": "",
-      "color": "罗兰紫",
-      "storage": "512GB",
-      "channel": "*",
-      "price": 4120,
-      "tags": [
-        "原封"
-      ],
-      "memberPrice": 4050
-    },
-    {
       "id": "huawei-66876",
       "sourceId": "66876",
       "shopId": "59219",
@@ -5298,15 +5280,15 @@
       "memberPrice": 10570
     },
     {
-      "id": "huawei-66967",
-      "sourceId": "66967",
+      "id": "huawei-66966",
+      "sourceId": "66966",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为",
-      "name": "Pura90 12+512GB原封丝绒黑",
+      "name": "Pura90 12+512GB原封罗兰紫",
       "model": "",
       "sku": "",
-      "color": "丝绒黑",
+      "color": "罗兰紫",
       "storage": "512GB",
       "channel": "*",
       "price": 4120,
@@ -5334,12 +5316,12 @@
       "memberPrice": 11630
     },
     {
-      "id": "huawei-67472",
-      "sourceId": "67472",
+      "id": "huawei-66967",
+      "sourceId": "66967",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为",
-      "name": "Pura90 12+512GB原封丝绒黑-省外",
+      "name": "Pura90 12+512GB原封丝绒黑",
       "model": "",
       "sku": "",
       "color": "丝绒黑",
@@ -5363,22 +5345,22 @@
       "color": "星际蓝",
       "storage": "512GB",
       "channel": "*",
-      "price": 11270,
+      "price": 11300,
       "tags": [
         "原封"
       ],
-      "memberPrice": 11200
+      "memberPrice": 11230
     },
     {
-      "id": "huawei-66968",
-      "sourceId": "66968",
+      "id": "huawei-67472",
+      "sourceId": "67472",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为",
-      "name": "Pura90 12+512GB原封雪域白",
+      "name": "Pura90 12+512GB原封丝绒黑-省外",
       "model": "",
       "sku": "",
-      "color": "雪域白",
+      "color": "丝绒黑",
       "storage": "512GB",
       "channel": "*",
       "price": 4120,
@@ -5399,11 +5381,47 @@
       "color": "零度白",
       "storage": "",
       "channel": "*",
-      "price": 6700,
+      "price": 6690,
       "tags": [
         "原封"
       ],
-      "memberPrice": 6630
+      "memberPrice": 6620
+    },
+    {
+      "id": "huawei-66968",
+      "sourceId": "66968",
+      "shopId": "59219",
+      "brand": "huawei",
+      "category": "华为",
+      "name": "Pura90 12+512GB原封雪域白",
+      "model": "",
+      "sku": "",
+      "color": "雪域白",
+      "storage": "512GB",
+      "channel": "*",
+      "price": 4120,
+      "tags": [
+        "原封"
+      ],
+      "memberPrice": 4050
+    },
+    {
+      "id": "huawei-68256",
+      "sourceId": "68256",
+      "shopId": "59219",
+      "brand": "huawei",
+      "category": "华为",
+      "name": "Pura X View12+512亚麻灰",
+      "model": "",
+      "sku": "",
+      "color": "亚麻灰",
+      "storage": "",
+      "channel": "*",
+      "price": 6640,
+      "tags": [
+        "原封"
+      ],
+      "memberPrice": 6570
     },
     {
       "id": "huawei-69206",
@@ -5424,15 +5442,15 @@
       "memberPrice": 12850
     },
     {
-      "id": "huawei-68256",
-      "sourceId": "68256",
+      "id": "huawei-68255",
+      "sourceId": "68255",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为",
-      "name": "Pura X View12+512亚麻灰",
+      "name": "Pura X View12+512跃影红",
       "model": "",
       "sku": "",
-      "color": "亚麻灰",
+      "color": "跃影红",
       "storage": "",
       "channel": "*",
       "price": 6650,
@@ -5460,22 +5478,22 @@
       "memberPrice": 12930
     },
     {
-      "id": "huawei-68255",
-      "sourceId": "68255",
+      "id": "huawei-68258",
+      "sourceId": "68258",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为",
-      "name": "Pura X View12+512跃影红",
+      "name": "Pura X View12+1T零度白",
       "model": "",
       "sku": "",
-      "color": "跃影红",
-      "storage": "",
+      "color": "零度白",
+      "storage": "1T",
       "channel": "*",
-      "price": 6700,
+      "price": 8090,
       "tags": [
         "原封"
       ],
-      "memberPrice": 6630
+      "memberPrice": 8020
     },
     {
       "id": "huawei-69205",
@@ -5496,22 +5514,22 @@
       "memberPrice": 12700
     },
     {
-      "id": "huawei-68258",
-      "sourceId": "68258",
+      "id": "huawei-68259",
+      "sourceId": "68259",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为",
-      "name": "Pura X View12+1T零度白",
+      "name": "Pura X View12+1T跃影红",
       "model": "",
       "sku": "",
-      "color": "零度白",
+      "color": "跃影红",
       "storage": "1T",
       "channel": "*",
-      "price": 8090,
+      "price": 8050,
       "tags": [
         "原封"
       ],
-      "memberPrice": 8020
+      "memberPrice": 7980
     },
     {
       "id": "huawei-69203",
@@ -5532,22 +5550,22 @@
       "memberPrice": 12050
     },
     {
-      "id": "huawei-68259",
-      "sourceId": "68259",
+      "id": "huawei-65054",
+      "sourceId": "65054",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为",
-      "name": "Pura X View12+1T跃影红",
+      "name": "MateX7 16GB+512GB 典藏版幻影紫原封",
       "model": "",
       "sku": "",
-      "color": "跃影红",
-      "storage": "1T",
+      "color": "幻影紫",
+      "storage": "512GB",
       "channel": "*",
-      "price": 8050,
+      "price": 12140,
       "tags": [
         "原封"
       ],
-      "memberPrice": 7980
+      "memberPrice": 12070
     },
     {
       "id": "huawei-69201",
@@ -5568,42 +5586,6 @@
       "memberPrice": 12080
     },
     {
-      "id": "huawei-65054",
-      "sourceId": "65054",
-      "shopId": "59219",
-      "brand": "huawei",
-      "category": "华为",
-      "name": "MateX7 16GB+512GB 典藏版幻影紫原封",
-      "model": "",
-      "sku": "",
-      "color": "幻影紫",
-      "storage": "512GB",
-      "channel": "*",
-      "price": 12140,
-      "tags": [
-        "原封"
-      ],
-      "memberPrice": 12070
-    },
-    {
-      "id": "huawei-69301",
-      "sourceId": "69301",
-      "shopId": "59219",
-      "brand": "huawei",
-      "category": "华为",
-      "name": "Mate90pro max 12+512 玫瑰金原封",
-      "model": "",
-      "sku": "",
-      "color": "玫瑰金",
-      "storage": "",
-      "channel": "*",
-      "price": 8150,
-      "tags": [
-        "原封"
-      ],
-      "memberPrice": 8080
-    },
-    {
       "id": "huawei-65052",
       "sourceId": "65052",
       "shopId": "59219",
@@ -5615,22 +5597,22 @@
       "color": "云锦白",
       "storage": "512GB",
       "channel": "*",
-      "price": 12020,
+      "price": 12040,
       "tags": [
         "原封"
       ],
-      "memberPrice": 11950
+      "memberPrice": 11970
     },
     {
-      "id": "huawei-69300",
-      "sourceId": "69300",
+      "id": "huawei-69301",
+      "sourceId": "69301",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为",
-      "name": "Mate90pro max 12+512 曜石黑原封",
+      "name": "Mate90pro max 12+512 玫瑰金原封",
       "model": "",
       "sku": "",
-      "color": "曜石黑",
+      "color": "玫瑰金",
       "storage": "",
       "channel": "*",
       "price": 8150,
@@ -5658,15 +5640,15 @@
       "memberPrice": 12880
     },
     {
-      "id": "huawei-69302",
-      "sourceId": "69302",
+      "id": "huawei-69300",
+      "sourceId": "69300",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为",
-      "name": "Mate90pro max 12+512 翡冷翠原封",
+      "name": "Mate90pro max 12+512 曜石黑原封",
       "model": "",
       "sku": "",
-      "color": "翡冷翠",
+      "color": "曜石黑",
       "storage": "",
       "channel": "*",
       "price": 8150,
@@ -5692,6 +5674,42 @@
         "原封"
       ],
       "memberPrice": 12830
+    },
+    {
+      "id": "huawei-69302",
+      "sourceId": "69302",
+      "shopId": "59219",
+      "brand": "huawei",
+      "category": "华为",
+      "name": "Mate90pro max 12+512 翡冷翠原封",
+      "model": "",
+      "sku": "",
+      "color": "翡冷翠",
+      "storage": "",
+      "channel": "*",
+      "price": 8150,
+      "tags": [
+        "原封"
+      ],
+      "memberPrice": 8080
+    },
+    {
+      "id": "huawei-64876",
+      "sourceId": "64876",
+      "shopId": "59219",
+      "brand": "huawei",
+      "category": "华为",
+      "name": "Mate80 12GB+512GB 雪域白原封",
+      "model": "",
+      "sku": "",
+      "color": "雪域白",
+      "storage": "512GB",
+      "channel": "*",
+      "price": 4390,
+      "tags": [
+        "原封"
+      ],
+      "memberPrice": 4320
     },
     {
       "id": "huawei-64952",
@@ -6648,24 +6666,6 @@
       "memberPrice": 8500
     },
     {
-      "id": "huawei-64900",
-      "sourceId": "64900",
-      "shopId": "59219",
-      "brand": "huawei",
-      "category": "华为",
-      "name": "Mate80Pro 16GB+1TB 曜石黑原封",
-      "model": "",
-      "sku": "",
-      "color": "曜石黑",
-      "storage": "1TB",
-      "channel": "*",
-      "price": 6720,
-      "tags": [
-        "原封"
-      ],
-      "memberPrice": 6650
-    },
-    {
       "id": "huawei-59188",
       "sourceId": "59188",
       "shopId": "59219",
@@ -6682,114 +6682,6 @@
         "原封"
       ],
       "memberPrice": 3700
-    },
-    {
-      "id": "huawei-65076",
-      "sourceId": "65076",
-      "shopId": "59219",
-      "brand": "huawei",
-      "category": "华为全国",
-      "name": "MateX7 12GB+512GB 寰宇红原封-省外",
-      "model": "",
-      "sku": "",
-      "color": "寰宇红",
-      "storage": "512GB",
-      "channel": "*",
-      "price": 11370,
-      "tags": [
-        "原封"
-      ],
-      "memberPrice": 11300
-    },
-    {
-      "id": "huawei-59186",
-      "sourceId": "59186",
-      "shopId": "59219",
-      "brand": "huawei",
-      "category": "华为全国",
-      "name": "Mate70 12+512GB云杉绿原封-省外",
-      "model": "",
-      "sku": "",
-      "color": "云杉绿",
-      "storage": "512GB",
-      "channel": "*",
-      "price": 3500,
-      "tags": [
-        "原封"
-      ],
-      "memberPrice": 3430
-    },
-    {
-      "id": "huawei-65077",
-      "sourceId": "65077",
-      "shopId": "59219",
-      "brand": "huawei",
-      "category": "华为全国",
-      "name": "MateX7 12GB+512GB 曜石黑原封-省外",
-      "model": "",
-      "sku": "",
-      "color": "曜石黑",
-      "storage": "512GB",
-      "channel": "*",
-      "price": 11790,
-      "tags": [
-        "原封"
-      ],
-      "memberPrice": 11720
-    },
-    {
-      "id": "huawei-59187",
-      "sourceId": "59187",
-      "shopId": "59219",
-      "brand": "huawei",
-      "category": "华为全国",
-      "name": "Mate70 12+512GB曜石黑原封-省外",
-      "model": "",
-      "sku": "",
-      "color": "曜石黑",
-      "storage": "512GB",
-      "channel": "*",
-      "price": 3850,
-      "tags": [
-        "原封"
-      ],
-      "memberPrice": 3780
-    },
-    {
-      "id": "huawei-65081",
-      "sourceId": "65081",
-      "shopId": "59219",
-      "brand": "huawei",
-      "category": "华为全国",
-      "name": "MateX7 16GB+512GB 典藏版云锦白原封-省外",
-      "model": "",
-      "sku": "",
-      "color": "云锦白",
-      "storage": "512GB",
-      "channel": "*",
-      "price": 12070,
-      "tags": [
-        "原封"
-      ],
-      "memberPrice": 12000
-    },
-    {
-      "id": "huawei-59191",
-      "sourceId": "59191",
-      "shopId": "59219",
-      "brand": "huawei",
-      "category": "华为全国",
-      "name": "Mate70 12+1TB云杉绿原封-省外",
-      "model": "",
-      "sku": "",
-      "color": "云杉绿",
-      "storage": "1TB",
-      "channel": "*",
-      "price": 4150,
-      "tags": [
-        "原封"
-      ],
-      "memberPrice": 4080
     },
     {
       "id": "huawei-65082",
@@ -6810,22 +6702,22 @@
       "memberPrice": 12300
     },
     {
-      "id": "huawei-59209",
-      "sourceId": "59209",
+      "id": "huawei-59186",
+      "sourceId": "59186",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为全国",
-      "name": "Mate70Pro 12+512GB雪域白原封-省外",
+      "name": "Mate70 12+512GB云杉绿原封-省外",
       "model": "",
       "sku": "",
-      "color": "雪域白",
+      "color": "云杉绿",
       "storage": "512GB",
       "channel": "*",
-      "price": 3930,
+      "price": 3500,
       "tags": [
         "原封"
       ],
-      "memberPrice": 3860
+      "memberPrice": 3430
     },
     {
       "id": "huawei-65084",
@@ -6846,22 +6738,22 @@
       "memberPrice": 12200
     },
     {
-      "id": "huawei-59208",
-      "sourceId": "59208",
+      "id": "huawei-59187",
+      "sourceId": "59187",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为全国",
-      "name": "Mate70Pro 12+512GB曜石黑原封-省外",
+      "name": "Mate70 12+512GB曜石黑原封-省外",
       "model": "",
       "sku": "",
       "color": "曜石黑",
       "storage": "512GB",
       "channel": "*",
-      "price": 3970,
+      "price": 3850,
       "tags": [
         "原封"
       ],
-      "memberPrice": 3900
+      "memberPrice": 3780
     },
     {
       "id": "huawei-65080",
@@ -6882,22 +6774,22 @@
       "memberPrice": 12320
     },
     {
-      "id": "huawei-59228",
-      "sourceId": "59228",
+      "id": "huawei-59191",
+      "sourceId": "59191",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为全国",
-      "name": "Mate70Pro+ 16+512GB墨韵黑原封-省外",
+      "name": "Mate70 12+1TB云杉绿原封-省外",
       "model": "",
       "sku": "",
-      "color": "",
-      "storage": "512GB",
+      "color": "云杉绿",
+      "storage": "1TB",
       "channel": "*",
-      "price": 4600,
+      "price": 4150,
       "tags": [
         "原封"
       ],
-      "memberPrice": 4530
+      "memberPrice": 4080
     },
     {
       "id": "huawei-65086",
@@ -6918,6 +6810,114 @@
       "memberPrice": 13280
     },
     {
+      "id": "huawei-59209",
+      "sourceId": "59209",
+      "shopId": "59219",
+      "brand": "huawei",
+      "category": "华为全国",
+      "name": "Mate70Pro 12+512GB雪域白原封-省外",
+      "model": "",
+      "sku": "",
+      "color": "雪域白",
+      "storage": "512GB",
+      "channel": "*",
+      "price": 3930,
+      "tags": [
+        "原封"
+      ],
+      "memberPrice": 3860
+    },
+    {
+      "id": "huawei-64960",
+      "sourceId": "64960",
+      "shopId": "59219",
+      "brand": "huawei",
+      "category": "华为全国",
+      "name": "Mate80 12GB+256GB 雪域白原封-省外",
+      "model": "",
+      "sku": "",
+      "color": "雪域白",
+      "storage": "256GB",
+      "channel": "*",
+      "price": 4000,
+      "tags": [
+        "原封"
+      ],
+      "memberPrice": 3930
+    },
+    {
+      "id": "huawei-59208",
+      "sourceId": "59208",
+      "shopId": "59219",
+      "brand": "huawei",
+      "category": "华为全国",
+      "name": "Mate70Pro 12+512GB曜石黑原封-省外",
+      "model": "",
+      "sku": "",
+      "color": "曜石黑",
+      "storage": "512GB",
+      "channel": "*",
+      "price": 3970,
+      "tags": [
+        "原封"
+      ],
+      "memberPrice": 3900
+    },
+    {
+      "id": "huawei-64959",
+      "sourceId": "64959",
+      "shopId": "59219",
+      "brand": "huawei",
+      "category": "华为全国",
+      "name": "Mate80 12GB+256GB 曜石黑原封-省外",
+      "model": "",
+      "sku": "",
+      "color": "曜石黑",
+      "storage": "256GB",
+      "channel": "*",
+      "price": 4000,
+      "tags": [
+        "原封"
+      ],
+      "memberPrice": 3930
+    },
+    {
+      "id": "huawei-59228",
+      "sourceId": "59228",
+      "shopId": "59219",
+      "brand": "huawei",
+      "category": "华为全国",
+      "name": "Mate70Pro+ 16+512GB墨韵黑原封-省外",
+      "model": "",
+      "sku": "",
+      "color": "",
+      "storage": "512GB",
+      "channel": "*",
+      "price": 4600,
+      "tags": [
+        "原封"
+      ],
+      "memberPrice": 4530
+    },
+    {
+      "id": "huawei-64969",
+      "sourceId": "64969",
+      "shopId": "59219",
+      "brand": "huawei",
+      "category": "华为全国",
+      "name": "Mate80 12GB+512GB 晨曦金原封-省外",
+      "model": "",
+      "sku": "",
+      "color": "晨曦金",
+      "storage": "512GB",
+      "channel": "*",
+      "price": 4350,
+      "tags": [
+        "原封"
+      ],
+      "memberPrice": 4280
+    },
+    {
       "id": "huawei-58907",
       "sourceId": "58907",
       "shopId": "59219",
@@ -6934,114 +6934,6 @@
         "原封"
       ],
       "memberPrice": 3350
-    },
-    {
-      "id": "huawei-64960",
-      "sourceId": "64960",
-      "shopId": "59219",
-      "brand": "huawei",
-      "category": "华为全国",
-      "name": "Mate80 12GB+256GB 雪域白原封-省外",
-      "model": "",
-      "sku": "",
-      "color": "雪域白",
-      "storage": "256GB",
-      "channel": "*",
-      "price": 4070,
-      "tags": [
-        "原封"
-      ],
-      "memberPrice": 4000
-    },
-    {
-      "id": "huawei-57316",
-      "sourceId": "57316",
-      "shopId": "59219",
-      "brand": "huawei",
-      "category": "华为全国",
-      "name": "Pura70-12GB+512GB5G原封羽砂黑(北斗版)-省外",
-      "model": "",
-      "sku": "",
-      "color": "羽砂黑",
-      "storage": "12GB",
-      "channel": "*",
-      "price": 3390,
-      "tags": [
-        "原封"
-      ],
-      "memberPrice": 3320
-    },
-    {
-      "id": "huawei-64959",
-      "sourceId": "64959",
-      "shopId": "59219",
-      "brand": "huawei",
-      "category": "华为全国",
-      "name": "Mate80 12GB+256GB 曜石黑原封-省外",
-      "model": "",
-      "sku": "",
-      "color": "曜石黑",
-      "storage": "256GB",
-      "channel": "*",
-      "price": 4050,
-      "tags": [
-        "原封"
-      ],
-      "memberPrice": 3980
-    },
-    {
-      "id": "huawei-67054",
-      "sourceId": "67054",
-      "shopId": "59219",
-      "brand": "huawei",
-      "category": "华为全国",
-      "name": "Pura X 16GB+512GB 原封型格橙-省外",
-      "model": "",
-      "sku": "",
-      "color": "",
-      "storage": "512GB",
-      "channel": "*",
-      "price": 6290,
-      "tags": [
-        "原封"
-      ],
-      "memberPrice": 6220
-    },
-    {
-      "id": "huawei-64969",
-      "sourceId": "64969",
-      "shopId": "59219",
-      "brand": "huawei",
-      "category": "华为全国",
-      "name": "Mate80 12GB+512GB 晨曦金原封-省外",
-      "model": "",
-      "sku": "",
-      "color": "晨曦金",
-      "storage": "512GB",
-      "channel": "*",
-      "price": 4360,
-      "tags": [
-        "原封"
-      ],
-      "memberPrice": 4290
-    },
-    {
-      "id": "huawei-61406",
-      "sourceId": "61406",
-      "shopId": "59219",
-      "brand": "huawei",
-      "category": "华为全国",
-      "name": "Pura X 典藏版 16GB+512GB 原封型格红-省外",
-      "model": "",
-      "sku": "",
-      "color": "型格红",
-      "storage": "512GB",
-      "channel": "*",
-      "price": 6500,
-      "tags": [
-        "原封"
-      ],
-      "memberPrice": 6430
     },
     {
       "id": "huawei-64968",
@@ -7062,22 +6954,22 @@
       "memberPrice": 4320
     },
     {
-      "id": "huawei-63368",
-      "sourceId": "63368",
+      "id": "huawei-57316",
+      "sourceId": "57316",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为全国",
-      "name": "Pura80 12+256GB5G原封丝绒白-省外",
+      "name": "Pura70-12GB+512GB5G原封羽砂黑(北斗版)-省外",
       "model": "",
       "sku": "",
-      "color": "",
-      "storage": "",
+      "color": "羽砂黑",
+      "storage": "12GB",
       "channel": "*",
-      "price": 3430,
+      "price": 3390,
       "tags": [
         "原封"
       ],
-      "memberPrice": 3360
+      "memberPrice": 3320
     },
     {
       "id": "huawei-64970",
@@ -7091,29 +6983,29 @@
       "color": "云杉绿",
       "storage": "512GB",
       "channel": "*",
-      "price": 4360,
+      "price": 4350,
       "tags": [
         "原封"
       ],
-      "memberPrice": 4290
+      "memberPrice": 4280
     },
     {
-      "id": "huawei-63369",
-      "sourceId": "63369",
+      "id": "huawei-61397",
+      "sourceId": "61397",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为全国",
-      "name": "Pura80 12+256GB5G原封丝绒黑-省外",
+      "name": "Pura X 12GB+512GB 原封零度白-省外",
       "model": "",
       "sku": "",
-      "color": "丝绒黑",
-      "storage": "",
+      "color": "零度白",
+      "storage": "512GB",
       "channel": "*",
-      "price": 3450,
+      "price": 6020,
       "tags": [
         "原封"
       ],
-      "memberPrice": 3380
+      "memberPrice": 5950
     },
     {
       "id": "huawei-64967",
@@ -7134,22 +7026,22 @@
       "memberPrice": 4350
     },
     {
-      "id": "huawei-63371",
-      "sourceId": "63371",
+      "id": "huawei-67054",
+      "sourceId": "67054",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为全国",
-      "name": "Pura80 12+256GB5G原封丝绒金-省外",
+      "name": "Pura X 16GB+512GB 原封型格橙-省外",
       "model": "",
       "sku": "",
       "color": "",
-      "storage": "",
+      "storage": "512GB",
       "channel": "*",
-      "price": 3450,
+      "price": 6270,
       "tags": [
         "原封"
       ],
-      "memberPrice": 3380
+      "memberPrice": 6200
     },
     {
       "id": "huawei-64978",
@@ -7170,22 +7062,22 @@
       "memberPrice": 4630
     },
     {
-      "id": "huawei-63375",
-      "sourceId": "63375",
+      "id": "huawei-61406",
+      "sourceId": "61406",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为全国",
-      "name": "Pura80 12+512GB5G原封丝绒白-省外",
+      "name": "Pura X 典藏版 16GB+512GB 原封型格红-省外",
       "model": "",
       "sku": "",
-      "color": "",
-      "storage": "",
+      "color": "型格红",
+      "storage": "512GB",
       "channel": "*",
-      "price": 3770,
+      "price": 6500,
       "tags": [
         "原封"
       ],
-      "memberPrice": 3700
+      "memberPrice": 6430
     },
     {
       "id": "huawei-64976",
@@ -7206,22 +7098,22 @@
       "memberPrice": 4620
     },
     {
-      "id": "huawei-63374",
-      "sourceId": "63374",
+      "id": "huawei-63368",
+      "sourceId": "63368",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为全国",
-      "name": "Pura80 12+512GB5G原封丝绒黑-省外",
+      "name": "Pura80 12+256GB5G原封丝绒白-省外",
       "model": "",
       "sku": "",
-      "color": "丝绒黑",
+      "color": "",
       "storage": "",
       "channel": "*",
-      "price": 3790,
+      "price": 3430,
       "tags": [
         "原封"
       ],
-      "memberPrice": 3720
+      "memberPrice": 3360
     },
     {
       "id": "huawei-64975",
@@ -7242,22 +7134,22 @@
       "memberPrice": 4780
     },
     {
-      "id": "huawei-63373",
-      "sourceId": "63373",
+      "id": "huawei-63369",
+      "sourceId": "63369",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为全国",
-      "name": "Pura80 12+512GB5G原封丝绒绿-省外",
+      "name": "Pura80 12+256GB5G原封丝绒黑-省外",
       "model": "",
       "sku": "",
-      "color": "",
+      "color": "丝绒黑",
       "storage": "",
       "channel": "*",
-      "price": 3650,
+      "price": 3450,
       "tags": [
         "原封"
       ],
-      "memberPrice": 3580
+      "memberPrice": 3380
     },
     {
       "id": "huawei-64985",
@@ -7278,22 +7170,22 @@
       "memberPrice": 4670
     },
     {
-      "id": "huawei-62801",
-      "sourceId": "62801",
+      "id": "huawei-63371",
+      "sourceId": "63371",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为全国",
-      "name": "Pura80Pro 12+512GB5G原封釉黑-省外",
+      "name": "Pura80 12+256GB5G原封丝绒金-省外",
       "model": "",
       "sku": "",
-      "color": "釉黑",
+      "color": "",
       "storage": "",
       "channel": "*",
-      "price": 4050,
+      "price": 3450,
       "tags": [
         "原封"
       ],
-      "memberPrice": 3980
+      "memberPrice": 3380
     },
     {
       "id": "huawei-64986",
@@ -7314,22 +7206,22 @@
       "memberPrice": 4670
     },
     {
-      "id": "huawei-62802",
-      "sourceId": "62802",
+      "id": "huawei-63375",
+      "sourceId": "63375",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为全国",
-      "name": "Pura80Pro 12+512GB5G原封釉金-省外",
+      "name": "Pura80 12+512GB5G原封丝绒白-省外",
       "model": "",
       "sku": "",
       "color": "",
       "storage": "",
       "channel": "*",
-      "price": 3990,
+      "price": 3770,
       "tags": [
         "原封"
       ],
-      "memberPrice": 3920
+      "memberPrice": 3700
     },
     {
       "id": "huawei-64984",
@@ -7350,22 +7242,22 @@
       "memberPrice": 4670
     },
     {
-      "id": "huawei-62807",
-      "sourceId": "62807",
+      "id": "huawei-63374",
+      "sourceId": "63374",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为全国",
-      "name": "Pura80Pro+ 16+512GB5G原封釉白-省外",
+      "name": "Pura80 12+512GB5G原封丝绒黑-省外",
       "model": "",
       "sku": "",
-      "color": "釉白",
+      "color": "丝绒黑",
       "storage": "",
       "channel": "*",
-      "price": 4270,
+      "price": 3770,
       "tags": [
         "原封"
       ],
-      "memberPrice": 4200
+      "memberPrice": 3700
     },
     {
       "id": "huawei-64989",
@@ -7386,22 +7278,22 @@
       "memberPrice": 5130
     },
     {
-      "id": "huawei-62806",
-      "sourceId": "62806",
+      "id": "huawei-63373",
+      "sourceId": "63373",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为全国",
-      "name": "Pura80Pro+ 16+512GB5G原封釉黑-省外",
+      "name": "Pura80 12+512GB5G原封丝绒绿-省外",
       "model": "",
       "sku": "",
-      "color": "釉黑",
+      "color": "",
       "storage": "",
       "channel": "*",
-      "price": 4330,
+      "price": 3650,
       "tags": [
         "原封"
       ],
-      "memberPrice": 4260
+      "memberPrice": 3580
     },
     {
       "id": "huawei-64987",
@@ -7422,22 +7314,22 @@
       "memberPrice": 5280
     },
     {
-      "id": "huawei-62815",
-      "sourceId": "62815",
+      "id": "huawei-62801",
+      "sourceId": "62801",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为全国",
-      "name": "Pura80Ultra 16+512GB5G原封鎏光黑-省外",
+      "name": "Pura80Pro 12+512GB5G原封釉黑-省外",
       "model": "",
       "sku": "",
-      "color": "鎏光黑",
+      "color": "釉黑",
       "storage": "",
       "channel": "*",
-      "price": 4600,
+      "price": 4050,
       "tags": [
         "原封"
       ],
-      "memberPrice": 4530
+      "memberPrice": 3980
     },
     {
       "id": "huawei-64990",
@@ -7458,22 +7350,22 @@
       "memberPrice": 5130
     },
     {
-      "id": "huawei-62814",
-      "sourceId": "62814",
+      "id": "huawei-62802",
+      "sourceId": "62802",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为全国",
-      "name": "Pura80Ultra 16+512GB5G原封鎏光金-省外",
+      "name": "Pura80Pro 12+512GB5G原封釉金-省外",
       "model": "",
       "sku": "",
-      "color": "鎏光金",
+      "color": "",
       "storage": "",
       "channel": "*",
-      "price": 4690,
+      "price": 3990,
       "tags": [
         "原封"
       ],
-      "memberPrice": 4620
+      "memberPrice": 3920
     },
     {
       "id": "huawei-64988",
@@ -7494,22 +7386,58 @@
       "memberPrice": 5180
     },
     {
-      "id": "huawei-66884",
-      "sourceId": "66884",
+      "id": "huawei-62807",
+      "sourceId": "62807",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为全国",
-      "name": "Pura X Max12+512GB 原封幻夜黑-省外",
+      "name": "Pura80Pro+ 16+512GB5G原封釉白-省外",
       "model": "",
       "sku": "",
-      "color": "幻夜黑",
-      "storage": "512GB",
+      "color": "釉白",
+      "storage": "",
       "channel": "*",
-      "price": 10630,
+      "price": 4270,
       "tags": [
         "原封"
       ],
-      "memberPrice": 10560
+      "memberPrice": 4200
+    },
+    {
+      "id": "huawei-65020",
+      "sourceId": "65020",
+      "shopId": "59219",
+      "brand": "huawei",
+      "category": "华为全国",
+      "name": "Mate80Pro Max 16GB+512GB 极夜黑原封-省外",
+      "model": "",
+      "sku": "",
+      "color": "",
+      "storage": "512GB",
+      "channel": "*",
+      "price": 6420,
+      "tags": [
+        "原封"
+      ],
+      "memberPrice": 6350
+    },
+    {
+      "id": "huawei-62806",
+      "sourceId": "62806",
+      "shopId": "59219",
+      "brand": "huawei",
+      "category": "华为全国",
+      "name": "Pura80Pro+ 16+512GB5G原封釉黑-省外",
+      "model": "",
+      "sku": "",
+      "color": "釉黑",
+      "storage": "",
+      "channel": "*",
+      "price": 4330,
+      "tags": [
+        "原封"
+      ],
+      "memberPrice": 4260
     },
     {
       "id": "huawei-67474",
@@ -7530,22 +7458,22 @@
       "memberPrice": 3680
     },
     {
-      "id": "huawei-66883",
-      "sourceId": "66883",
+      "id": "huawei-62815",
+      "sourceId": "62815",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为全国",
-      "name": "Pura X Max12+512GB 原封活力橙-省外",
+      "name": "Pura80Ultra 16+512GB5G原封鎏光黑-省外",
       "model": "",
       "sku": "",
-      "color": "活力橙",
-      "storage": "512GB",
+      "color": "鎏光黑",
+      "storage": "",
       "channel": "*",
-      "price": 10720,
+      "price": 4600,
       "tags": [
         "原封"
       ],
-      "memberPrice": 10650
+      "memberPrice": 4530
     },
     {
       "id": "huawei-66807",
@@ -7566,22 +7494,22 @@
       "memberPrice": 4800
     },
     {
-      "id": "huawei-66885",
-      "sourceId": "66885",
+      "id": "huawei-62814",
+      "sourceId": "62814",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为全国",
-      "name": "Pura X Max12+512GB 原封零度白-省外",
+      "name": "Pura80Ultra 16+512GB5G原封鎏光金-省外",
       "model": "",
       "sku": "",
-      "color": "零度白",
-      "storage": "512GB",
+      "color": "鎏光金",
+      "storage": "",
       "channel": "*",
-      "price": 10800,
+      "price": 4690,
       "tags": [
         "原封"
       ],
-      "memberPrice": 10730
+      "memberPrice": 4620
     },
     {
       "id": "huawei-66824",
@@ -7602,22 +7530,22 @@
       "memberPrice": 5550
     },
     {
-      "id": "huawei-66886",
-      "sourceId": "66886",
+      "id": "huawei-66884",
+      "sourceId": "66884",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为全国",
-      "name": "Pura X Max12+512GB 原封橄榄金-省外",
+      "name": "Pura X Max12+512GB 原封幻夜黑-省外",
       "model": "",
       "sku": "",
-      "color": "橄榄金",
+      "color": "幻夜黑",
       "storage": "512GB",
       "channel": "*",
-      "price": 10690,
+      "price": 10620,
       "tags": [
         "原封"
       ],
-      "memberPrice": 10620
+      "memberPrice": 10550
     },
     {
       "id": "huawei-66827",
@@ -7631,29 +7559,29 @@
       "color": "曜石黑",
       "storage": "512GB",
       "channel": "*",
-      "price": 5620,
+      "price": 5590,
       "tags": [
         "原封"
       ],
-      "memberPrice": 5550
+      "memberPrice": 5520
     },
     {
-      "id": "huawei-68261",
-      "sourceId": "68261",
+      "id": "huawei-66883",
+      "sourceId": "66883",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为全国",
-      "name": "Pura X View12+256幻夜黑-省外",
+      "name": "Pura X Max12+512GB 原封活力橙-省外",
       "model": "",
       "sku": "",
-      "color": "幻夜黑",
-      "storage": "",
+      "color": "活力橙",
+      "storage": "512GB",
       "channel": "*",
-      "price": 5750,
+      "price": 10720,
       "tags": [
         "原封"
       ],
-      "memberPrice": 5680
+      "memberPrice": 10650
     },
     {
       "id": "huawei-59342",
@@ -7674,22 +7602,22 @@
       "memberPrice": 7720
     },
     {
-      "id": "huawei-68262",
-      "sourceId": "68262",
+      "id": "huawei-66885",
+      "sourceId": "66885",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为全国",
-      "name": "Pura X View12+256零度白-省外",
+      "name": "Pura X Max12+512GB 原封零度白-省外",
       "model": "",
       "sku": "",
       "color": "零度白",
-      "storage": "",
+      "storage": "512GB",
       "channel": "*",
-      "price": 5900,
+      "price": 10770,
       "tags": [
         "原封"
       ],
-      "memberPrice": 5830
+      "memberPrice": 10700
     },
     {
       "id": "huawei-59348",
@@ -7710,22 +7638,22 @@
       "memberPrice": 7720
     },
     {
-      "id": "huawei-68264",
-      "sourceId": "68264",
+      "id": "huawei-66886",
+      "sourceId": "66886",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为全国",
-      "name": "Pura X View12+256亚麻灰-省外",
+      "name": "Pura X Max12+512GB 原封橄榄金-省外",
       "model": "",
       "sku": "",
-      "color": "亚麻灰",
-      "storage": "",
+      "color": "橄榄金",
+      "storage": "512GB",
       "channel": "*",
-      "price": 5900,
+      "price": 10690,
       "tags": [
         "原封"
       ],
-      "memberPrice": 5830
+      "memberPrice": 10620
     },
     {
       "id": "huawei-59276",
@@ -7746,22 +7674,22 @@
       "memberPrice": 8550
     },
     {
-      "id": "huawei-68263",
-      "sourceId": "68263",
+      "id": "huawei-68261",
+      "sourceId": "68261",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为全国",
-      "name": "Pura X View12+256跃影红-省外",
+      "name": "Pura X View12+256幻夜黑-省外",
       "model": "",
       "sku": "",
-      "color": "跃影红",
+      "color": "幻夜黑",
       "storage": "",
       "channel": "*",
-      "price": 5920,
+      "price": 5740,
       "tags": [
         "原封"
       ],
-      "memberPrice": 5850
+      "memberPrice": 5670
     },
     {
       "id": "huawei-63734",
@@ -7782,22 +7710,22 @@
       "memberPrice": 14450
     },
     {
-      "id": "huawei-66901",
-      "sourceId": "66901",
+      "id": "huawei-68262",
+      "sourceId": "68262",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为全国",
-      "name": "Pura X Max典藏版16+512GB 原封幻夜黑-省外",
+      "name": "Pura X View12+256零度白-省外",
       "model": "",
       "sku": "",
-      "color": "幻夜黑",
-      "storage": "512GB",
+      "color": "零度白",
+      "storage": "",
       "channel": "*",
-      "price": 11740,
+      "price": 5870,
       "tags": [
         "原封"
       ],
-      "memberPrice": 11670
+      "memberPrice": 5800
     },
     {
       "id": "huawei-63731",
@@ -7818,22 +7746,22 @@
       "memberPrice": 14350
     },
     {
-      "id": "huawei-66904",
-      "sourceId": "66904",
+      "id": "huawei-68264",
+      "sourceId": "68264",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为全国",
-      "name": "Pura X Max典藏版16+512GB 原封活力橙-省外",
+      "name": "Pura X View12+256亚麻灰-省外",
       "model": "",
       "sku": "",
-      "color": "活力橙",
-      "storage": "512GB",
+      "color": "亚麻灰",
+      "storage": "",
       "channel": "*",
-      "price": 11720,
+      "price": 5870,
       "tags": [
         "原封"
       ],
-      "memberPrice": 11650
+      "memberPrice": 5800
     },
     {
       "id": "huawei-63733",
@@ -7854,22 +7782,22 @@
       "memberPrice": 13950
     },
     {
-      "id": "huawei-66900",
-      "sourceId": "66900",
+      "id": "huawei-68263",
+      "sourceId": "68263",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为全国",
-      "name": "Pura X Max典藏版16+512GB 原封零度白-省外",
+      "name": "Pura X View12+256跃影红-省外",
       "model": "",
       "sku": "",
-      "color": "零度白",
-      "storage": "512GB",
+      "color": "跃影红",
+      "storage": "",
       "channel": "*",
-      "price": 11770,
+      "price": 5850,
       "tags": [
         "原封"
       ],
-      "memberPrice": 11700
+      "memberPrice": 5780
     },
     {
       "id": "huawei-68435",
@@ -7890,22 +7818,22 @@
       "memberPrice": 20880
     },
     {
-      "id": "huawei-66902",
-      "sourceId": "66902",
+      "id": "huawei-66901",
+      "sourceId": "66901",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为全国",
-      "name": "Pura X Max典藏版16+512GB 原封橄榄金-省外",
+      "name": "Pura X Max典藏版16+512GB 原封幻夜黑-省外",
       "model": "",
       "sku": "",
-      "color": "橄榄金",
+      "color": "幻夜黑",
       "storage": "512GB",
       "channel": "*",
-      "price": 11690,
+      "price": 11740,
       "tags": [
         "原封"
       ],
-      "memberPrice": 11620
+      "memberPrice": 11670
     },
     {
       "id": "huawei-68433",
@@ -7919,29 +7847,29 @@
       "color": "",
       "storage": "",
       "channel": "*",
-      "price": 21000,
+      "price": 20950,
       "tags": [
         "原封"
       ],
-      "memberPrice": 20930
+      "memberPrice": 20880
     },
     {
-      "id": "huawei-68265",
-      "sourceId": "68265",
+      "id": "huawei-66904",
+      "sourceId": "66904",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为全国",
-      "name": "Pura X View12+512幻夜黑-省外",
+      "name": "Pura X Max典藏版16+512GB 原封活力橙-省外",
       "model": "",
       "sku": "",
-      "color": "幻夜黑",
-      "storage": "",
+      "color": "活力橙",
+      "storage": "512GB",
       "channel": "*",
-      "price": 6720,
+      "price": 11720,
       "tags": [
         "原封"
       ],
-      "memberPrice": 6650
+      "memberPrice": 11650
     },
     {
       "id": "huawei-68434",
@@ -7962,22 +7890,22 @@
       "memberPrice": 20600
     },
     {
-      "id": "huawei-68267",
-      "sourceId": "68267",
+      "id": "huawei-66902",
+      "sourceId": "66902",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为全国",
-      "name": "Pura X View12+512跃影红-省外",
+      "name": "Pura X Max典藏版16+512GB 原封橄榄金-省外",
       "model": "",
       "sku": "",
-      "color": "跃影红",
-      "storage": "",
+      "color": "橄榄金",
+      "storage": "512GB",
       "channel": "*",
-      "price": 6800,
+      "price": 11690,
       "tags": [
         "原封"
       ],
-      "memberPrice": 6730
+      "memberPrice": 11620
     },
     {
       "id": "huawei-63748",
@@ -7998,22 +7926,22 @@
       "memberPrice": 15600
     },
     {
-      "id": "huawei-66906",
-      "sourceId": "66906",
+      "id": "huawei-68265",
+      "sourceId": "68265",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为全国",
-      "name": "Pura X Max典藏版16+1TB 原封幻夜黑-省外",
+      "name": "Pura X View12+512幻夜黑-省外",
       "model": "",
       "sku": "",
       "color": "幻夜黑",
-      "storage": "1TB",
+      "storage": "",
       "channel": "*",
-      "price": 12770,
+      "price": 6720,
       "tags": [
         "原封"
       ],
-      "memberPrice": 12700
+      "memberPrice": 6650
     },
     {
       "id": "huawei-63746",
@@ -8034,15 +7962,15 @@
       "memberPrice": 14800
     },
     {
-      "id": "huawei-66907",
-      "sourceId": "66907",
+      "id": "huawei-66906",
+      "sourceId": "66906",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为全国",
-      "name": "Pura X Max典藏版16+1TB 原封零度白-省外",
+      "name": "Pura X Max典藏版16+1TB 原封幻夜黑-省外",
       "model": "",
       "sku": "",
-      "color": "零度白",
+      "color": "幻夜黑",
       "storage": "1TB",
       "channel": "*",
       "price": 12770,
@@ -8070,22 +7998,22 @@
       "memberPrice": 22650
     },
     {
-      "id": "huawei-65073",
-      "sourceId": "65073",
+      "id": "huawei-66907",
+      "sourceId": "66907",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为全国",
-      "name": "MateX7 12GB+256GB 寰宇红原封-省外",
+      "name": "Pura X Max典藏版16+1TB 原封零度白-省外",
       "model": "",
       "sku": "",
-      "color": "寰宇红",
-      "storage": "256GB",
+      "color": "零度白",
+      "storage": "1TB",
       "channel": "*",
-      "price": 10500,
+      "price": 12770,
       "tags": [
         "原封"
       ],
-      "memberPrice": 10430
+      "memberPrice": 12700
     },
     {
       "id": "huawei-68436",
@@ -8106,22 +8034,22 @@
       "memberPrice": 22750
     },
     {
-      "id": "huawei-65070",
-      "sourceId": "65070",
+      "id": "huawei-65073",
+      "sourceId": "65073",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为全国",
-      "name": "MateX7 12GB+256GB 曜石黑原封-省外",
+      "name": "MateX7 12GB+256GB 寰宇红原封-省外",
       "model": "",
       "sku": "",
-      "color": "曜石黑",
+      "color": "寰宇红",
       "storage": "256GB",
       "channel": "*",
-      "price": 10420,
+      "price": 10490,
       "tags": [
         "原封"
       ],
-      "memberPrice": 10350
+      "memberPrice": 10420
     },
     {
       "id": "huawei-68437",
@@ -8178,22 +8106,22 @@
       "memberPrice": 23600
     },
     {
-      "id": "huawei-65078",
-      "sourceId": "65078",
+      "id": "huawei-65076",
+      "sourceId": "65076",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为全国",
-      "name": "MateX7 12GB+512GB 云锦白原封-省外",
+      "name": "MateX7 12GB+512GB 寰宇红原封-省外",
       "model": "",
       "sku": "",
-      "color": "云锦白",
+      "color": "寰宇红",
       "storage": "512GB",
       "channel": "*",
-      "price": 11400,
+      "price": 11350,
       "tags": [
         "原封"
       ],
-      "memberPrice": 11330
+      "memberPrice": 11280
     },
     {
       "id": "huawei-68439",
@@ -8207,29 +8135,29 @@
       "color": "",
       "storage": "1T",
       "channel": "*",
-      "price": 23770,
+      "price": 23720,
       "tags": [
         "原封"
       ],
-      "memberPrice": 23700
+      "memberPrice": 23650
     },
     {
-      "id": "huawei-65079",
-      "sourceId": "65079",
+      "id": "huawei-65077",
+      "sourceId": "65077",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为全国",
-      "name": "MateX7 12GB+512GB 云锦蓝原封-省外",
+      "name": "MateX7 12GB+512GB 曜石黑原封-省外",
       "model": "",
       "sku": "",
-      "color": "云锦蓝",
+      "color": "曜石黑",
       "storage": "512GB",
       "channel": "*",
-      "price": 11320,
+      "price": 11750,
       "tags": [
         "原封"
       ],
-      "memberPrice": 11250
+      "memberPrice": 11680
     },
     {
       "id": "honor-67260",
@@ -9006,6 +8934,78 @@
       "memberPrice": 3999
     },
     {
+      "id": "honor-67701",
+      "sourceId": "67701",
+      "shopId": "59219",
+      "brand": "honor",
+      "category": "荣耀",
+      "name": "荣耀X70 ProMax 8+512GB5G旭日金原封",
+      "model": "",
+      "sku": "",
+      "color": "",
+      "storage": "",
+      "channel": "*",
+      "price": 2080,
+      "tags": [
+        "原封"
+      ],
+      "memberPrice": 2020
+    },
+    {
+      "id": "honor-69725",
+      "sourceId": "69725",
+      "shopId": "59219",
+      "brand": "honor",
+      "category": "荣耀",
+      "name": "荣耀700 12GB+512GB5G蓝调原封",
+      "model": "",
+      "sku": "",
+      "color": "",
+      "storage": "12GB",
+      "channel": "*",
+      "price": 4299,
+      "tags": [
+        "原封"
+      ],
+      "memberPrice": 3999
+    },
+    {
+      "id": "honor-63224",
+      "sourceId": "63224",
+      "shopId": "59219",
+      "brand": "honor",
+      "category": "荣耀",
+      "name": "荣耀X70 12+256GB5G幻夜黑原封",
+      "model": "",
+      "sku": "",
+      "color": "幻夜黑",
+      "storage": "",
+      "channel": "*",
+      "price": 2060,
+      "tags": [
+        "原封"
+      ],
+      "memberPrice": 2000
+    },
+    {
+      "id": "honor-69722",
+      "sourceId": "69722",
+      "shopId": "59219",
+      "brand": "honor",
+      "category": "荣耀",
+      "name": "荣耀700 12GB+512GB5G冷白原封",
+      "model": "",
+      "sku": "",
+      "color": "",
+      "storage": "12GB",
+      "channel": "*",
+      "price": 4299,
+      "tags": [
+        "原封"
+      ],
+      "memberPrice": 3999
+    },
+    {
       "id": "samsung-64360",
       "sourceId": "64360",
       "shopId": "59219",
@@ -9165,7 +9165,7 @@
       "tags": [
         "原封"
       ],
-      "memberPrice": null
+      "memberPrice": 16950
     },
     {
       "id": "samsung-68283",
@@ -9201,7 +9201,7 @@
       "tags": [
         "原封"
       ],
-      "memberPrice": null
+      "memberPrice": 16950
     },
     {
       "id": "samsung-68285",
@@ -17248,11 +17248,11 @@
       "color": "白色",
       "storage": "",
       "channel": "*",
-      "price": 5560,
+      "price": 5580,
       "tags": [
         "原封"
       ],
-      "memberPrice": 5500
+      "memberPrice": 5520
     },
     {
       "id": "xiaomi-58267",
@@ -19120,11 +19120,11 @@
       "color": "黑色",
       "storage": "",
       "channel": "*",
-      "price": 3110,
+      "price": 3130,
       "tags": [
         "原封"
       ],
-      "memberPrice": 3050
+      "memberPrice": 3070
     },
     {
       "id": "xiaomi-69425",
@@ -21069,78 +21069,6 @@
         "原封"
       ],
       "memberPrice": 5400
-    },
-    {
-      "id": "honor-67701",
-      "sourceId": "67701",
-      "shopId": "59219",
-      "brand": "honor",
-      "category": "荣耀",
-      "name": "荣耀X70 ProMax 8+512GB5G旭日金原封",
-      "model": "",
-      "sku": "",
-      "color": "",
-      "storage": "",
-      "channel": "*",
-      "price": 2080,
-      "tags": [
-        "原封"
-      ],
-      "memberPrice": 2020
-    },
-    {
-      "id": "honor-69725",
-      "sourceId": "69725",
-      "shopId": "59219",
-      "brand": "honor",
-      "category": "荣耀",
-      "name": "荣耀700 12GB+512GB5G蓝调原封",
-      "model": "",
-      "sku": "",
-      "color": "",
-      "storage": "12GB",
-      "channel": "*",
-      "price": 4299,
-      "tags": [
-        "原封"
-      ],
-      "memberPrice": 3999
-    },
-    {
-      "id": "honor-63224",
-      "sourceId": "63224",
-      "shopId": "59219",
-      "brand": "honor",
-      "category": "荣耀",
-      "name": "荣耀X70 12+256GB5G幻夜黑原封",
-      "model": "",
-      "sku": "",
-      "color": "幻夜黑",
-      "storage": "",
-      "channel": "*",
-      "price": 2060,
-      "tags": [
-        "原封"
-      ],
-      "memberPrice": 2000
-    },
-    {
-      "id": "honor-69722",
-      "sourceId": "69722",
-      "shopId": "59219",
-      "brand": "honor",
-      "category": "荣耀",
-      "name": "荣耀700 12GB+512GB5G冷白原封",
-      "model": "",
-      "sku": "",
-      "color": "",
-      "storage": "12GB",
-      "channel": "*",
-      "price": 4299,
-      "tags": [
-        "原封"
-      ],
-      "memberPrice": 3999
     },
     {
       "id": "honor-63227",
@@ -27040,11 +26968,11 @@
       "color": "",
       "storage": "",
       "channel": "*",
-      "price": 2360,
+      "price": 2380,
       "tags": [
         "原封"
       ],
-      "memberPrice": 2320
+      "memberPrice": 2340
     },
     {
       "id": "huawei-64537",
@@ -27076,11 +27004,11 @@
       "color": "深空灰",
       "storage": "",
       "channel": "*",
-      "price": 2430,
+      "price": 2420,
       "tags": [
         "原封"
       ],
-      "memberPrice": 2390
+      "memberPrice": 2380
     },
     {
       "id": "huawei-64544",
@@ -27263,6 +27191,42 @@
       "memberPrice": 2120
     },
     {
+      "id": "huawei-65174",
+      "sourceId": "65174",
+      "shopId": "59219",
+      "brand": "huawei",
+      "category": "华为融合",
+      "name": "华为FreeBuds-Pro5 悦彰耳机 大地金",
+      "model": "",
+      "sku": "",
+      "color": "",
+      "storage": "",
+      "channel": "*",
+      "price": 1020,
+      "tags": [
+        "原封"
+      ],
+      "memberPrice": 980
+    },
+    {
+      "id": "huawei-68513",
+      "sourceId": "68513",
+      "shopId": "59219",
+      "brand": "huawei",
+      "category": "华为融合",
+      "name": "华为平板MatePad-TXZ-W10-11.5寸-2026款鸿蒙焕新版8+256Gwifi柔光版冰霜银原封",
+      "model": "",
+      "sku": "",
+      "color": "",
+      "storage": "",
+      "channel": "*",
+      "price": 2450,
+      "tags": [
+        "原封"
+      ],
+      "memberPrice": 2410
+    },
+    {
       "id": "huawei-65173",
       "sourceId": "65173",
       "shopId": "59219",
@@ -27274,19 +27238,19 @@
       "color": "雪域白",
       "storage": "",
       "channel": "*",
-      "price": 930,
+      "price": 960,
       "tags": [
         "原封"
       ],
-      "memberPrice": 890
+      "memberPrice": 920
     },
     {
-      "id": "huawei-68513",
-      "sourceId": "68513",
+      "id": "huawei-68512",
+      "sourceId": "68512",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为融合",
-      "name": "华为平板MatePad-TXZ-W10-11.5寸-2026款鸿蒙焕新版8+256Gwifi柔光版冰霜银原封",
+      "name": "华为平板MatePad-TXZ-W10-11.5寸-2026款鸿蒙焕新版8+256Gwifi柔光版海岛蓝原封",
       "model": "",
       "sku": "",
       "color": "",
@@ -27317,12 +27281,12 @@
       "memberPrice": 980
     },
     {
-      "id": "huawei-68512",
-      "sourceId": "68512",
+      "id": "huawei-68514",
+      "sourceId": "68514",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为融合",
-      "name": "华为平板MatePad-TXZ-W10-11.5寸-2026款鸿蒙焕新版8+256Gwifi柔光版海岛蓝原封",
+      "name": "华为平板MatePad-TXZ-W10-11.5寸-2026款鸿蒙焕新版8+256Gwifi柔光版羽砂紫原封",
       "model": "",
       "sku": "",
       "color": "",
@@ -27353,22 +27317,22 @@
       "memberPrice": 375
     },
     {
-      "id": "huawei-68514",
-      "sourceId": "68514",
+      "id": "huawei-68541",
+      "sourceId": "68541",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为融合",
-      "name": "华为平板MatePad-TXZ-W10-11.5寸-2026款鸿蒙焕新版8+256Gwifi柔光版羽砂紫原封",
+      "name": "华为平板C5e第二代-11寸8+128Gwifi(学而思学习机)星云灰原封",
       "model": "",
       "sku": "",
-      "color": "",
+      "color": "星云灰",
       "storage": "",
       "channel": "*",
-      "price": 2450,
+      "price": 1620,
       "tags": [
         "原封"
       ],
-      "memberPrice": 2410
+      "memberPrice": 1580
     },
     {
       "id": "huawei-69370",
@@ -27389,22 +27353,22 @@
       "memberPrice": 360
     },
     {
-      "id": "huawei-68541",
-      "sourceId": "68541",
+      "id": "huawei-56856",
+      "sourceId": "56856",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为融合",
-      "name": "华为平板C5e第二代-11寸8+128Gwifi(学而思学习机)星云灰原封",
+      "name": "华为平板MatePad-SE-2024款-AGS6-W00-11寸8+128Gwifi星海蓝原封",
       "model": "",
       "sku": "",
-      "color": "星云灰",
+      "color": "星海蓝",
       "storage": "",
       "channel": "*",
-      "price": 1620,
+      "price": 1470,
       "tags": [
         "原封"
       ],
-      "memberPrice": 1580
+      "memberPrice": 1430
     },
     {
       "id": "huawei-62294",
@@ -27425,15 +27389,15 @@
       "memberPrice": 370
     },
     {
-      "id": "huawei-56856",
-      "sourceId": "56856",
+      "id": "huawei-56777",
+      "sourceId": "56777",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为融合",
-      "name": "华为平板MatePad-SE-2024款-AGS6-W00-11寸8+128Gwifi星海蓝原封",
+      "name": "华为平板MatePad-SE-2024款-AGS6-W00-11寸8+128Gwifi星云灰原封",
       "model": "",
       "sku": "",
-      "color": "星海蓝",
+      "color": "星云灰",
       "storage": "",
       "channel": "*",
       "price": 1470,
@@ -27461,42 +27425,6 @@
       "memberPrice": 360
     },
     {
-      "id": "huawei-56777",
-      "sourceId": "56777",
-      "shopId": "59219",
-      "brand": "huawei",
-      "category": "华为融合",
-      "name": "华为平板MatePad-SE-2024款-AGS6-W00-11寸8+128Gwifi星云灰原封",
-      "model": "",
-      "sku": "",
-      "color": "星云灰",
-      "storage": "",
-      "channel": "*",
-      "price": 1470,
-      "tags": [
-        "原封"
-      ],
-      "memberPrice": 1430
-    },
-    {
-      "id": "huawei-60045",
-      "sourceId": "60045",
-      "shopId": "59219",
-      "brand": "huawei",
-      "category": "华为融合",
-      "name": "华为FreeBuds-SE3无线耳机黑色",
-      "model": "",
-      "sku": "",
-      "color": "黑色",
-      "storage": "",
-      "channel": "*",
-      "price": 155,
-      "tags": [
-        "原封"
-      ],
-      "memberPrice": 115
-    },
-    {
       "id": "huawei-56855",
       "sourceId": "56855",
       "shopId": "59219",
@@ -27515,15 +27443,15 @@
       "memberPrice": 1500
     },
     {
-      "id": "huawei-60046",
-      "sourceId": "60046",
+      "id": "huawei-60045",
+      "sourceId": "60045",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为融合",
-      "name": "华为FreeBuds-SE3无线耳机金色",
+      "name": "华为FreeBuds-SE3无线耳机黑色",
       "model": "",
       "sku": "",
-      "color": "",
+      "color": "黑色",
       "storage": "",
       "channel": "*",
       "price": 155,
@@ -27551,22 +27479,22 @@
       "memberPrice": 1480
     },
     {
-      "id": "huawei-64871",
-      "sourceId": "64871",
+      "id": "huawei-60046",
+      "sourceId": "60046",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为融合",
-      "name": "华为FreeBuds-SE4无线耳机 ANC降噪版 陶瓷白原封",
+      "name": "华为FreeBuds-SE3无线耳机金色",
       "model": "",
       "sku": "",
       "color": "",
       "storage": "",
       "channel": "*",
-      "price": 180,
+      "price": 155,
       "tags": [
         "原封"
       ],
-      "memberPrice": 140
+      "memberPrice": 115
     },
     {
       "id": "huawei-58671",
@@ -27587,15 +27515,15 @@
       "memberPrice": 1380
     },
     {
-      "id": "huawei-64870",
-      "sourceId": "64870",
+      "id": "huawei-64871",
+      "sourceId": "64871",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为融合",
-      "name": "华为FreeBuds-SE4无线耳机 ANC降噪版 曜石黑原封",
+      "name": "华为FreeBuds-SE4无线耳机 ANC降噪版 陶瓷白原封",
       "model": "",
       "sku": "",
-      "color": "曜石黑",
+      "color": "",
       "storage": "",
       "channel": "*",
       "price": 180,
@@ -27623,22 +27551,22 @@
       "memberPrice": 1450
     },
     {
-      "id": "huawei-61508",
-      "sourceId": "61508",
+      "id": "huawei-64870",
+      "sourceId": "64870",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为融合",
-      "name": "华为FreeBuds6 悦彰耳机极光紫",
+      "name": "华为FreeBuds-SE4无线耳机 ANC降噪版 曜石黑原封",
       "model": "",
       "sku": "",
-      "color": "",
+      "color": "曜石黑",
       "storage": "",
       "channel": "*",
-      "price": 580,
+      "price": 180,
       "tags": [
         "原封"
       ],
-      "memberPrice": 540
+      "memberPrice": 140
     },
     {
       "id": "huawei-68196",
@@ -27659,22 +27587,22 @@
       "memberPrice": 1460
     },
     {
-      "id": "huawei-61509",
-      "sourceId": "61509",
+      "id": "huawei-61508",
+      "sourceId": "61508",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为融合",
-      "name": "华为FreeBuds6 悦彰耳机天际白",
+      "name": "华为FreeBuds6 悦彰耳机极光紫",
       "model": "",
       "sku": "",
-      "color": "天际白",
+      "color": "",
       "storage": "",
       "channel": "*",
-      "price": 530,
+      "price": 580,
       "tags": [
         "原封"
       ],
-      "memberPrice": 490
+      "memberPrice": 540
     },
     {
       "id": "huawei-62262",
@@ -27695,22 +27623,22 @@
       "memberPrice": 580
     },
     {
-      "id": "huawei-61507",
-      "sourceId": "61507",
+      "id": "huawei-61509",
+      "sourceId": "61509",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为融合",
-      "name": "华为FreeBuds6 悦彰耳机星空黑",
+      "name": "华为FreeBuds6 悦彰耳机天际白",
       "model": "",
       "sku": "",
-      "color": "星空黑",
+      "color": "天际白",
       "storage": "",
       "channel": "*",
-      "price": 600,
+      "price": 530,
       "tags": [
         "原封"
       ],
-      "memberPrice": 560
+      "memberPrice": 490
     },
     {
       "id": "huawei-67437",
@@ -27731,22 +27659,22 @@
       "memberPrice": 1330
     },
     {
-      "id": "huawei-57179",
-      "sourceId": "57179",
+      "id": "huawei-61507",
+      "sourceId": "61507",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为融合",
-      "name": "华为FreeBuds6i无线耳机 幻夜黑",
+      "name": "华为FreeBuds6 悦彰耳机星空黑",
       "model": "",
       "sku": "",
-      "color": "幻夜黑",
+      "color": "星空黑",
       "storage": "",
       "channel": "*",
-      "price": 280,
+      "price": 600,
       "tags": [
         "原封"
       ],
-      "memberPrice": 240
+      "memberPrice": 560
     },
     {
       "id": "huawei-67438",
@@ -27767,15 +27695,15 @@
       "memberPrice": 1340
     },
     {
-      "id": "huawei-57180",
-      "sourceId": "57180",
+      "id": "huawei-57179",
+      "sourceId": "57179",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为融合",
-      "name": "华为FreeBuds6i无线耳机 天际白",
+      "name": "华为FreeBuds6i无线耳机 幻夜黑",
       "model": "",
       "sku": "",
-      "color": "天际白",
+      "color": "幻夜黑",
       "storage": "",
       "channel": "*",
       "price": 280,
@@ -27803,22 +27731,22 @@
       "memberPrice": 1370
     },
     {
-      "id": "huawei-63763",
-      "sourceId": "63763",
+      "id": "huawei-57180",
+      "sourceId": "57180",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为融合",
-      "name": "华为FreeBuds7i无线耳机 贝母白",
+      "name": "华为FreeBuds6i无线耳机 天际白",
       "model": "",
       "sku": "",
-      "color": "",
+      "color": "天际白",
       "storage": "",
       "channel": "*",
-      "price": 400,
+      "price": 280,
       "tags": [
         "原封"
       ],
-      "memberPrice": 360
+      "memberPrice": 240
     },
     {
       "id": "huawei-66972",
@@ -27839,15 +27767,15 @@
       "memberPrice": 695
     },
     {
-      "id": "huawei-63764",
-      "sourceId": "63764",
+      "id": "huawei-63763",
+      "sourceId": "63763",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为融合",
-      "name": "华为FreeBuds7i无线耳机 深空灰",
+      "name": "华为FreeBuds7i无线耳机 贝母白",
       "model": "",
       "sku": "",
-      "color": "深空灰",
+      "color": "",
       "storage": "",
       "channel": "*",
       "price": 400,
@@ -27875,15 +27803,15 @@
       "memberPrice": 710
     },
     {
-      "id": "huawei-63765",
-      "sourceId": "63765",
+      "id": "huawei-63764",
+      "sourceId": "63764",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为融合",
-      "name": "华为FreeBuds7i无线耳机 樱语粉",
+      "name": "华为FreeBuds7i无线耳机 深空灰",
       "model": "",
       "sku": "",
-      "color": "",
+      "color": "深空灰",
       "storage": "",
       "channel": "*",
       "price": 400,
@@ -27911,22 +27839,22 @@
       "memberPrice": 710
     },
     {
-      "id": "huawei-68527",
-      "sourceId": "68527",
+      "id": "huawei-63765",
+      "sourceId": "63765",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为融合",
-      "name": "华为FreeBuds7 悦彰耳机日光橙",
+      "name": "华为FreeBuds7i无线耳机 樱语粉",
       "model": "",
       "sku": "",
       "color": "",
       "storage": "",
       "channel": "*",
-      "price": 750,
+      "price": 400,
       "tags": [
         "原封"
       ],
-      "memberPrice": 710
+      "memberPrice": 360
     },
     {
       "id": "huawei-67129",
@@ -27947,15 +27875,15 @@
       "memberPrice": 710
     },
     {
-      "id": "huawei-68529",
-      "sourceId": "68529",
+      "id": "huawei-68527",
+      "sourceId": "68527",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为融合",
-      "name": "华为FreeBuds7 悦彰耳机星空黑",
+      "name": "华为FreeBuds7 悦彰耳机日光橙",
       "model": "",
       "sku": "",
-      "color": "星空黑",
+      "color": "",
       "storage": "",
       "channel": "*",
       "price": 750,
@@ -27983,22 +27911,22 @@
       "memberPrice": 1880
     },
     {
-      "id": "huawei-68528",
-      "sourceId": "68528",
+      "id": "huawei-68529",
+      "sourceId": "68529",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为融合",
-      "name": "华为FreeBuds7 悦彰耳机月光白",
+      "name": "华为FreeBuds7 悦彰耳机星空黑",
       "model": "",
       "sku": "",
-      "color": "月光白",
+      "color": "星空黑",
       "storage": "",
       "channel": "*",
-      "price": 745,
+      "price": 750,
       "tags": [
         "原封"
       ],
-      "memberPrice": 705
+      "memberPrice": 710
     },
     {
       "id": "huawei-66847",
@@ -28019,22 +27947,22 @@
       "memberPrice": 1860
     },
     {
-      "id": "huawei-69159",
-      "sourceId": "69159",
+      "id": "huawei-68528",
+      "sourceId": "68528",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为融合",
-      "name": "华为FreeBudsNeo 降噪耳机 零度白",
+      "name": "华为FreeBuds7 悦彰耳机月光白",
       "model": "",
       "sku": "",
-      "color": "零度白",
+      "color": "月光白",
       "storage": "",
       "channel": "*",
-      "price": 500,
+      "price": 745,
       "tags": [
         "原封"
       ],
-      "memberPrice": 460
+      "memberPrice": 705
     },
     {
       "id": "huawei-65241",
@@ -28055,15 +27983,15 @@
       "memberPrice": 4940
     },
     {
-      "id": "huawei-69157",
-      "sourceId": "69157",
+      "id": "huawei-69159",
+      "sourceId": "69159",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为融合",
-      "name": "华为FreeBudsNeo 降噪耳机 星河银",
+      "name": "华为FreeBudsNeo 降噪耳机 零度白",
       "model": "",
       "sku": "",
-      "color": "",
+      "color": "零度白",
       "storage": "",
       "channel": "*",
       "price": 500,
@@ -28091,15 +28019,15 @@
       "memberPrice": 6180
     },
     {
-      "id": "huawei-69160",
-      "sourceId": "69160",
+      "id": "huawei-69157",
+      "sourceId": "69157",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为融合",
-      "name": "华为FreeBudsNeo 降噪耳机 星空黑",
+      "name": "华为FreeBudsNeo 降噪耳机 星河银",
       "model": "",
       "sku": "",
-      "color": "星空黑",
+      "color": "",
       "storage": "",
       "channel": "*",
       "price": 500,
@@ -28127,15 +28055,15 @@
       "memberPrice": 5550
     },
     {
-      "id": "huawei-69158",
-      "sourceId": "69158",
+      "id": "huawei-69160",
+      "sourceId": "69160",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为融合",
-      "name": "华为FreeBudsNeo 降噪耳机 星云粉",
+      "name": "华为FreeBudsNeo 降噪耳机 星空黑",
       "model": "",
       "sku": "",
-      "color": "",
+      "color": "星空黑",
       "storage": "",
       "channel": "*",
       "price": 500,
@@ -28163,22 +28091,22 @@
       "memberPrice": 5390
     },
     {
-      "id": "huawei-51682",
-      "sourceId": "51682",
+      "id": "huawei-69158",
+      "sourceId": "69158",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为融合",
-      "name": "华为FreeBuds5无线耳机至臻版珊瑚橙",
+      "name": "华为FreeBudsNeo 降噪耳机 星云粉",
       "model": "",
       "sku": "",
-      "color": "珊瑚橙",
+      "color": "",
       "storage": "",
       "channel": "*",
-      "price": 470,
+      "price": 500,
       "tags": [
         "原封"
       ],
-      "memberPrice": 430
+      "memberPrice": 460
     },
     {
       "id": "huawei-67067",
@@ -28199,22 +28127,22 @@
       "memberPrice": 2580
     },
     {
-      "id": "huawei-55774",
-      "sourceId": "55774",
+      "id": "huawei-51682",
+      "sourceId": "51682",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为融合",
-      "name": "华为FreeLace-Pro2无线耳机雅川青",
+      "name": "华为FreeBuds5无线耳机至臻版珊瑚橙",
       "model": "",
       "sku": "",
-      "color": "雅川青",
+      "color": "珊瑚橙",
       "storage": "",
       "channel": "*",
-      "price": 520,
+      "price": 470,
       "tags": [
         "原封"
       ],
-      "memberPrice": 480
+      "memberPrice": 430
     },
     {
       "id": "huawei-67068",
@@ -28235,23 +28163,22 @@
       "memberPrice": 2490
     },
     {
-      "id": "huawei-49590",
-      "sourceId": "49590",
+      "id": "huawei-55774",
+      "sourceId": "55774",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为融合",
-      "name": "华为经典耳机Type-c版CM33白",
+      "name": "华为FreeLace-Pro2无线耳机雅川青",
       "model": "",
       "sku": "",
-      "color": "",
+      "color": "雅川青",
       "storage": "",
       "channel": "*",
-      "price": 90,
+      "price": 520,
       "tags": [
-        "原封",
-        "缺货"
+        "原封"
       ],
-      "memberPrice": null
+      "memberPrice": 480
     },
     {
       "id": "huawei-67069",
@@ -28272,12 +28199,12 @@
       "memberPrice": 3030
     },
     {
-      "id": "huawei-49591",
-      "sourceId": "49591",
+      "id": "huawei-49590",
+      "sourceId": "49590",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为融合",
-      "name": "华为经典耳机Type-c版CM33黑",
+      "name": "华为经典耳机Type-c版CM33白",
       "model": "",
       "sku": "",
       "color": "",
@@ -28309,22 +28236,23 @@
       "memberPrice": 1950
     },
     {
-      "id": "huawei-61359",
-      "sourceId": "61359",
+      "id": "huawei-49591",
+      "sourceId": "49591",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为融合",
-      "name": "华为手环10 标准版 铝合金表壳冰川白原封",
+      "name": "华为经典耳机Type-c版CM33黑",
       "model": "",
       "sku": "",
-      "color": "冰川白",
+      "color": "",
       "storage": "",
       "channel": "*",
-      "price": 215,
+      "price": 90,
       "tags": [
-        "原封"
+        "原封",
+        "缺货"
       ],
-      "memberPrice": 175
+      "memberPrice": null
     },
     {
       "id": "huawei-62556",
@@ -28345,15 +28273,15 @@
       "memberPrice": 2150
     },
     {
-      "id": "huawei-61361",
-      "sourceId": "61361",
+      "id": "huawei-61359",
+      "sourceId": "61359",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为融合",
-      "name": "华为手环10 标准版 铝合金表壳托帕蓝原封",
+      "name": "华为手环10 标准版 铝合金表壳冰川白原封",
       "model": "",
       "sku": "",
-      "color": "",
+      "color": "冰川白",
       "storage": "",
       "channel": "*",
       "price": 215,
@@ -28381,22 +28309,22 @@
       "memberPrice": 2000
     },
     {
-      "id": "huawei-66449",
-      "sourceId": "66449",
+      "id": "huawei-61361",
+      "sourceId": "61361",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为融合",
-      "name": "华为手环11 NFC版 杏色铝合金表壳 星云杏氟橡胶表带原封",
+      "name": "华为手环10 标准版 铝合金表壳托帕蓝原封",
       "model": "",
       "sku": "",
       "color": "",
       "storage": "",
       "channel": "*",
-      "price": 280,
+      "price": 215,
       "tags": [
         "原封"
       ],
-      "memberPrice": 240
+      "memberPrice": 175
     },
     {
       "id": "huawei-62288",
@@ -28417,15 +28345,15 @@
       "memberPrice": 2050
     },
     {
-      "id": "huawei-67355",
-      "sourceId": "67355",
+      "id": "huawei-66449",
+      "sourceId": "66449",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为融合",
-      "name": "华为手环11 NFC版 银色铝合金表壳 流光紫氟橡胶表带原封",
+      "name": "华为手环11 NFC版 杏色铝合金表壳 星云杏氟橡胶表带原封",
       "model": "",
       "sku": "",
-      "color": "银色",
+      "color": "",
       "storage": "",
       "channel": "*",
       "price": 280,
@@ -28453,22 +28381,22 @@
       "memberPrice": 1820
     },
     {
-      "id": "huawei-66447",
-      "sourceId": "66447",
+      "id": "huawei-67355",
+      "sourceId": "67355",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为融合",
-      "name": "华为手环11 NFC版 锖色铝合金表壳 羽砂黑氟橡胶表带原封",
+      "name": "华为手环11 NFC版 银色铝合金表壳 流光紫氟橡胶表带原封",
       "model": "",
       "sku": "",
-      "color": "羽砂黑",
+      "color": "银色",
       "storage": "",
       "channel": "*",
-      "price": 270,
+      "price": 280,
       "tags": [
         "原封"
       ],
-      "memberPrice": 230
+      "memberPrice": 240
     },
     {
       "id": "huawei-69323",
@@ -28489,22 +28417,22 @@
       "memberPrice": 2440
     },
     {
-      "id": "huawei-66446",
-      "sourceId": "66446",
+      "id": "huawei-66447",
+      "sourceId": "66447",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为融合",
-      "name": "华为手环11 标准版 杏色铝合金表壳 星云杏氟橡胶表带原封",
+      "name": "华为手环11 NFC版 锖色铝合金表壳 羽砂黑氟橡胶表带原封",
       "model": "",
       "sku": "",
-      "color": "",
+      "color": "羽砂黑",
       "storage": "",
       "channel": "*",
-      "price": 250,
+      "price": 270,
       "tags": [
         "原封"
       ],
-      "memberPrice": 210
+      "memberPrice": 230
     },
     {
       "id": "huawei-69325",
@@ -28525,15 +28453,15 @@
       "memberPrice": 2470
     },
     {
-      "id": "huawei-67166",
-      "sourceId": "67166",
+      "id": "huawei-66446",
+      "sourceId": "66446",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为融合",
-      "name": "华为手环11 标准版 银色铝合金表壳 草木绿色氟橡胶表带原封",
+      "name": "华为手环11 标准版 杏色铝合金表壳 星云杏氟橡胶表带原封",
       "model": "",
       "sku": "",
-      "color": "银色",
+      "color": "",
       "storage": "",
       "channel": "*",
       "price": 250,
@@ -28561,12 +28489,12 @@
       "memberPrice": 2550
     },
     {
-      "id": "huawei-67165",
-      "sourceId": "67165",
+      "id": "huawei-67166",
+      "sourceId": "67166",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为融合",
-      "name": "华为手环11 标准版 银色铝合金表壳 流光紫色氟橡胶表带原封",
+      "name": "华为手环11 标准版 银色铝合金表壳 草木绿色氟橡胶表带原封",
       "model": "",
       "sku": "",
       "color": "银色",
@@ -28597,22 +28525,22 @@
       "memberPrice": 2430
     },
     {
-      "id": "huawei-66445",
-      "sourceId": "66445",
+      "id": "huawei-67165",
+      "sourceId": "67165",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为融合",
-      "name": "华为手环11 标准版 银色铝合金表壳 悦动白氟橡胶表带原封",
+      "name": "华为手环11 标准版 银色铝合金表壳 流光紫色氟橡胶表带原封",
       "model": "",
       "sku": "",
       "color": "银色",
       "storage": "",
       "channel": "*",
-      "price": 270,
+      "price": 250,
       "tags": [
         "原封"
       ],
-      "memberPrice": 230
+      "memberPrice": 210
     },
     {
       "id": "huawei-68817",
@@ -28633,22 +28561,22 @@
       "memberPrice": 2580
     },
     {
-      "id": "huawei-66444",
-      "sourceId": "66444",
+      "id": "huawei-66445",
+      "sourceId": "66445",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为融合",
-      "name": "华为手环11 标准版 锖色铝合金表壳 羽砂黑氟橡胶表带原封",
+      "name": "华为手环11 标准版 银色铝合金表壳 悦动白氟橡胶表带原封",
       "model": "",
       "sku": "",
-      "color": "羽砂黑",
+      "color": "银色",
       "storage": "",
       "channel": "*",
-      "price": 255,
+      "price": 270,
       "tags": [
         "原封"
       ],
-      "memberPrice": 215
+      "memberPrice": 230
     },
     {
       "id": "huawei-58238",
@@ -28669,22 +28597,22 @@
       "memberPrice": 800
     },
     {
-      "id": "huawei-66443",
-      "sourceId": "66443",
+      "id": "huawei-66444",
+      "sourceId": "66444",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为融合",
-      "name": "华为手环11 标准版B19 银色增强型聚合纤维表壳 流光紫氟橡胶表带原封",
+      "name": "华为手环11 标准版 锖色铝合金表壳 羽砂黑氟橡胶表带原封",
       "model": "",
       "sku": "",
-      "color": "银色",
+      "color": "羽砂黑",
       "storage": "",
       "channel": "*",
-      "price": 245,
+      "price": 255,
       "tags": [
         "原封"
       ],
-      "memberPrice": 205
+      "memberPrice": 215
     },
     {
       "id": "huawei-58237",
@@ -28705,22 +28633,22 @@
       "memberPrice": 890
     },
     {
-      "id": "huawei-66451",
-      "sourceId": "66451",
+      "id": "huawei-66443",
+      "sourceId": "66443",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为融合",
-      "name": "华为手环11Pro NFC版 银色铝合金表壳 海岛蓝氟橡胶表带原封",
+      "name": "华为手环11 标准版B19 银色增强型聚合纤维表壳 流光紫氟橡胶表带原封",
       "model": "",
       "sku": "",
       "color": "银色",
       "storage": "",
       "channel": "*",
-      "price": 335,
+      "price": 245,
       "tags": [
         "原封"
       ],
-      "memberPrice": 295
+      "memberPrice": 205
     },
     {
       "id": "huawei-58512",
@@ -28741,22 +28669,22 @@
       "memberPrice": 1530
     },
     {
-      "id": "huawei-66452",
-      "sourceId": "66452",
+      "id": "huawei-66451",
+      "sourceId": "66451",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为融合",
-      "name": "华为手环11Pro NFC版 钛色铝合金表壳 原野绿编制表带原封",
+      "name": "华为手环11Pro NFC版 银色铝合金表壳 海岛蓝氟橡胶表带原封",
       "model": "",
       "sku": "",
-      "color": "原野绿",
+      "color": "银色",
       "storage": "",
       "channel": "*",
-      "price": 340,
+      "price": 335,
       "tags": [
         "原封"
       ],
-      "memberPrice": 300
+      "memberPrice": 295
     },
     {
       "id": "huawei-58516",
@@ -28777,22 +28705,22 @@
       "memberPrice": 1450
     },
     {
-      "id": "huawei-66450",
-      "sourceId": "66450",
+      "id": "huawei-66452",
+      "sourceId": "66452",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为融合",
-      "name": "华为手环11Pro NFC版 锖色铝合金表壳 羽砂黑氟橡胶表带原封",
+      "name": "华为手环11Pro NFC版 钛色铝合金表壳 原野绿编制表带原封",
       "model": "",
       "sku": "",
-      "color": "羽砂黑",
+      "color": "原野绿",
       "storage": "",
       "channel": "*",
-      "price": 325,
+      "price": 340,
       "tags": [
         "原封"
       ],
-      "memberPrice": 285
+      "memberPrice": 300
     },
     {
       "id": "huawei-66348",
@@ -28813,22 +28741,22 @@
       "memberPrice": 750
     },
     {
-      "id": "huawei-50897",
-      "sourceId": "50897",
+      "id": "huawei-66450",
+      "sourceId": "66450",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为融合",
-      "name": "华为通话手环B7苍穹灰真皮表带原封",
+      "name": "华为手环11Pro NFC版 锖色铝合金表壳 羽砂黑氟橡胶表带原封",
       "model": "",
       "sku": "",
-      "color": "",
+      "color": "羽砂黑",
       "storage": "",
       "channel": "*",
-      "price": 990,
+      "price": 325,
       "tags": [
         "原封"
       ],
-      "memberPrice": 950
+      "memberPrice": 285
     },
     {
       "id": "huawei-65535",
@@ -28849,22 +28777,22 @@
       "memberPrice": 810
     },
     {
-      "id": "huawei-50874",
-      "sourceId": "50874",
+      "id": "huawei-50897",
+      "sourceId": "50897",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为融合",
-      "name": "华为通话手环B7曜金黑氟胶表带原封",
+      "name": "华为通话手环B7苍穹灰真皮表带原封",
       "model": "",
       "sku": "",
-      "color": "曜金黑",
+      "color": "",
       "storage": "",
       "channel": "*",
-      "price": 880,
+      "price": 990,
       "tags": [
         "原封"
       ],
-      "memberPrice": 840
+      "memberPrice": 950
     },
     {
       "id": "huawei-64093",
@@ -28885,22 +28813,22 @@
       "memberPrice": 890
     },
     {
-      "id": "huawei-62271",
-      "sourceId": "62271",
+      "id": "huawei-50874",
+      "sourceId": "50874",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为融合",
-      "name": "哈曼卡顿音箱国行版音乐琉璃4代黑色",
+      "name": "华为通话手环B7曜金黑氟胶表带原封",
       "model": "",
       "sku": "",
-      "color": "黑色",
+      "color": "曜金黑",
       "storage": "",
       "channel": "*",
-      "price": 1440,
+      "price": 880,
       "tags": [
         "原封"
       ],
-      "memberPrice": 1400
+      "memberPrice": 840
     },
     {
       "id": "huawei-64091",
@@ -28921,22 +28849,22 @@
       "memberPrice": 800
     },
     {
-      "id": "huawei-49673",
-      "sourceId": "49673",
+      "id": "huawei-62271",
+      "sourceId": "62271",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为融合",
-      "name": "华为智选生态产品海雀AI全景摄像头2.5K版HQ5C白",
+      "name": "哈曼卡顿音箱国行版音乐琉璃4代黑色",
       "model": "",
       "sku": "",
-      "color": "",
+      "color": "黑色",
       "storage": "",
       "channel": "*",
-      "price": 240,
+      "price": 1440,
       "tags": [
         "原封"
       ],
-      "memberPrice": 200
+      "memberPrice": 1400
     },
     {
       "id": "huawei-64094",
@@ -28957,22 +28885,22 @@
       "memberPrice": 860
     },
     {
-      "id": "huawei-65635",
-      "sourceId": "65635",
+      "id": "huawei-49673",
+      "sourceId": "49673",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为融合",
-      "name": "华为智选生态产品海雀智能摄像头3-4K版 尊享款",
+      "name": "华为智选生态产品海雀AI全景摄像头2.5K版HQ5C白",
       "model": "",
       "sku": "",
       "color": "",
       "storage": "",
       "channel": "*",
-      "price": 340,
+      "price": 240,
       "tags": [
         "原封"
       ],
-      "memberPrice": 300
+      "memberPrice": 200
     },
     {
       "id": "huawei-64092",
@@ -28993,22 +28921,22 @@
       "memberPrice": 970
     },
     {
-      "id": "huawei-68531",
-      "sourceId": "68531",
+      "id": "huawei-65635",
+      "sourceId": "65635",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为融合",
-      "name": "华为智选生态产品海雀智能摄像头5 4K版",
+      "name": "华为智选生态产品海雀智能摄像头3-4K版 尊享款",
       "model": "",
       "sku": "",
       "color": "",
       "storage": "",
       "channel": "*",
-      "price": 260,
+      "price": 340,
       "tags": [
         "原封"
       ],
-      "memberPrice": 220
+      "memberPrice": 300
     },
     {
       "id": "huawei-64096",
@@ -29029,22 +28957,22 @@
       "memberPrice": 1090
     },
     {
-      "id": "huawei-68532",
-      "sourceId": "68532",
+      "id": "huawei-68531",
+      "sourceId": "68531",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为融合",
-      "name": "华为智选生态产品海雀智能摄像头5i-4K版",
+      "name": "华为智选生态产品海雀智能摄像头5 4K版",
       "model": "",
       "sku": "",
       "color": "",
       "storage": "",
       "channel": "*",
-      "price": 230,
+      "price": 260,
       "tags": [
         "原封"
       ],
-      "memberPrice": 190
+      "memberPrice": 220
     },
     {
       "id": "huawei-64095",
@@ -29065,23 +28993,22 @@
       "memberPrice": 1070
     },
     {
-      "id": "huawei-64056",
-      "sourceId": "64056",
+      "id": "huawei-68532",
+      "sourceId": "68532",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为融合",
-      "name": "移动和家亲1080P高清家庭看护摄像机",
+      "name": "华为智选生态产品海雀智能摄像头5i-4K版",
       "model": "",
       "sku": "",
       "color": "",
       "storage": "",
       "channel": "*",
-      "price": 90,
+      "price": 230,
       "tags": [
-        "原封",
-        "缺货"
+        "原封"
       ],
-      "memberPrice": null
+      "memberPrice": 190
     },
     {
       "id": "huawei-64097",
@@ -29102,12 +29029,12 @@
       "memberPrice": 880
     },
     {
-      "id": "huawei-64055",
-      "sourceId": "64055",
+      "id": "huawei-64056",
+      "sourceId": "64056",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为融合",
-      "name": "移动和家亲岭雁科技音视频高清云台摄像头",
+      "name": "移动和家亲1080P高清家庭看护摄像机",
       "model": "",
       "sku": "",
       "color": "",
@@ -29139,12 +29066,12 @@
       "memberPrice": 1520
     },
     {
-      "id": "huawei-64057",
-      "sourceId": "64057",
+      "id": "huawei-64055",
+      "sourceId": "64055",
       "shopId": "59219",
       "brand": "huawei",
       "category": "华为融合",
-      "name": "移动和家亲智能云台摄像头",
+      "name": "移动和家亲岭雁科技音视频高清云台摄像头",
       "model": "",
       "sku": "",
       "color": "",
@@ -29174,6 +29101,25 @@
         "原封"
       ],
       "memberPrice": 1490
+    },
+    {
+      "id": "huawei-64057",
+      "sourceId": "64057",
+      "shopId": "59219",
+      "brand": "huawei",
+      "category": "华为融合",
+      "name": "移动和家亲智能云台摄像头",
+      "model": "",
+      "sku": "",
+      "color": "",
+      "storage": "",
+      "channel": "*",
+      "price": 90,
+      "tags": [
+        "原封",
+        "缺货"
+      ],
+      "memberPrice": null
     },
     {
       "id": "andun-56139",
@@ -38193,11 +38139,11 @@
       "color": "黑色",
       "storage": "",
       "channel": "*",
-      "price": 5500,
+      "price": 5480,
       "tags": [
         "原封"
       ],
-      "memberPrice": 5450
+      "memberPrice": 5430
     },
     {
       "id": "apple-68662",
