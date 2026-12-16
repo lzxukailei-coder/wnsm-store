@@ -1,6 +1,6 @@
 {
-  "updateTime": "2026-12-16 11:35",
-  "memberPriceTime": "2026-12-16 11:35",
+  "updateTime": "2026-12-16 17:47",
+  "memberPriceTime": "2026-12-16 17:47",
   "source": "http://www.lzbftx.vip/quoteList.action",
   "count": 2366,
   "memberCount": 2249,
@@ -7865,11 +7865,11 @@
       "color": "零度白",
       "storage": "",
       "channel": "*",
-      "price": 6740,
+      "price": 6770,
       "tags": [
         "原封"
       ],
-      "memberPrice": 6670
+      "memberPrice": 6700
     },
     {
       "id": "huawei-63731",
